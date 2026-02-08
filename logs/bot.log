@@ -1,0 +1,1271 @@
+[2026-02-08 01:59:13,069] [INFO] [__main__] - 🚀 Бот запускается...
+[2026-02-08 01:59:13,096] [INFO] [database.migrations] - Обновление БД с версии 0 до 2
+[2026-02-08 01:59:13,106] [INFO] [database.migrations] - Применяю миграцию v1...
+[2026-02-08 01:59:13,111] [INFO] [database.migrations] - Применение миграции v1...
+[2026-02-08 01:59:13,337] [INFO] [database.migrations] - Миграция v1 применена
+[2026-02-08 01:59:13,337] [INFO] [database.migrations] - Применяю миграцию v2...
+[2026-02-08 01:59:13,338] [INFO] [database.migrations] - Применение миграции v2 (Make payments fields nullable)...
+[2026-02-08 01:59:13,340] [INFO] [database.migrations] - Миграция v2 применена
+[2026-02-08 01:59:13,421] [INFO] [database.migrations] - БД обновлена до версии 2
+[2026-02-08 01:59:13,423] [INFO] [bot.services.scheduler] - 🕐 Планировщик ежедневных задач запущен
+[2026-02-08 01:59:13,423] [INFO] [bot.services.scheduler] - Следующий запуск задач через 1ч 0м
+[2026-02-08 01:59:13,425] [INFO] [bot.services.scheduler] - 🕐 Планировщик обновлений запущен
+[2026-02-08 01:59:13,425] [INFO] [bot.services.scheduler] - Следующая проверка обновлений через 10ч 0м
+[2026-02-08 01:59:13,541] [INFO] [__main__] - ✅ Бот запущен: @biotfd_bot
+[2026-02-08 01:59:13,542] [INFO] [aiogram.dispatcher] - Start polling
+[2026-02-08 01:59:13,659] [INFO] [aiogram.dispatcher] - Run polling for bot @biotfd_bot id=8563518142 - '1322t3tedw'
+[2026-02-08 01:59:21,624] [INFO] [database.requests] - Новый пользователь: 7299799719 (@Nikitkays0)
+[2026-02-08 01:59:22,333] [INFO] [aiogram.event] - Update id=468923703 is handled. Duration 720 ms by bot id=8563518142
+[2026-02-08 01:59:27,531] [INFO] [aiogram.event] - Update id=468923704 is handled. Duration 334 ms by bot id=8563518142
+[2026-02-08 01:59:30,011] [INFO] [aiogram.event] - Update id=468923705 is handled. Duration 292 ms by bot id=8563518142
+[2026-02-08 01:59:33,791] [INFO] [database.requests] - Настройка обновлена: broadcast_filter
+[2026-02-08 01:59:33,924] [INFO] [aiogram.event] - Update id=468923706 is not handled. Duration 143 ms by bot id=8563518142
+[2026-02-08 01:59:33,925] [ERROR] [aiogram.event] - Cause exception while process update id=468923706 by bot id=8563518142
+TelegramBadRequest: Telegram server says - Bad Request: message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message
+Traceback (most recent call last):
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 320, in _process_update
+    response = await self.feed_update(bot, update, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 164, in feed_update
+    response = await self.update.wrap_outer_middleware(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\error.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\user_context.py", line 58, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\fsm\middleware.py", line 43, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 71, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 283, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 161, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 153, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 189, in _propagate_event
+    response = await router.propagate_event(update_type=update_type, event=event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 161, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 153, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 189, in _propagate_event
+    response = await router.propagate_event(update_type=update_type, event=event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 161, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 153, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 181, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 71, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\Суетной-ПК\Desktop\555\bot\handlers\admin\broadcast.py", line 268, in broadcast_set_filter
+    await callback.message.edit_text(
+    ...<3 lines>...
+    )
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\methods\base.py", line 82, in emit
+    return await bot(self)
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\client\bot.py", line 484, in __call__
+    return await self.session(self, method, timeout=request_timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\client\session\base.py", line 259, in __call__
+    return cast(TelegramType, await middleware(bot, method))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Суетной-ПК\Desktop\555\bot\middlewares\parse_mode_fallback.py", line 34, in make_request
+    return await super().make_request(bot, method, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\client\session\aiohttp.py", line 177, in make_request
+    response = self.check_response(
+        bot=bot,
+    ...<2 lines>...
+        content=raw_result,
+    )
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\client\session\base.py", line 121, in check_response
+    raise TelegramBadRequest(method=method, message=description)
+aiogram.exceptions.TelegramBadRequest: Telegram server says - Bad Request: message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message
+[2026-02-08 01:59:38,793] [INFO] [database.requests] - Настройка обновлена: broadcast_filter
+[2026-02-08 01:59:39,141] [INFO] [aiogram.event] - Update id=468923707 is handled. Duration 359 ms by bot id=8563518142
+[2026-02-08 01:59:42,384] [INFO] [database.requests] - Настройка обновлена: broadcast_filter
+[2026-02-08 01:59:42,519] [INFO] [aiogram.event] - Update id=468923708 is not handled. Duration 146 ms by bot id=8563518142
+[2026-02-08 01:59:42,519] [ERROR] [aiogram.event] - Cause exception while process update id=468923708 by bot id=8563518142
+TelegramBadRequest: Telegram server says - Bad Request: message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message
+Traceback (most recent call last):
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 320, in _process_update
+    response = await self.feed_update(bot, update, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 164, in feed_update
+    response = await self.update.wrap_outer_middleware(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\error.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\user_context.py", line 58, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\fsm\middleware.py", line 43, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 71, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 283, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 161, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 153, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 189, in _propagate_event
+    response = await router.propagate_event(update_type=update_type, event=event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 161, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 153, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 189, in _propagate_event
+    response = await router.propagate_event(update_type=update_type, event=event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 161, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 153, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 181, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 71, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\Суетной-ПК\Desktop\555\bot\handlers\admin\broadcast.py", line 268, in broadcast_set_filter
+    await callback.message.edit_text(
+    ...<3 lines>...
+    )
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\methods\base.py", line 82, in emit
+    return await bot(self)
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\client\bot.py", line 484, in __call__
+    return await self.session(self, method, timeout=request_timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\client\session\base.py", line 259, in __call__
+    return cast(TelegramType, await middleware(bot, method))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Суетной-ПК\Desktop\555\bot\middlewares\parse_mode_fallback.py", line 34, in make_request
+    return await super().make_request(bot, method, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\client\session\aiohttp.py", line 177, in make_request
+    response = self.check_response(
+        bot=bot,
+    ...<2 lines>...
+        content=raw_result,
+    )
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\client\session\base.py", line 121, in check_response
+    raise TelegramBadRequest(method=method, message=description)
+aiogram.exceptions.TelegramBadRequest: Telegram server says - Bad Request: message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message
+[2026-02-08 01:59:44,063] [INFO] [database.requests] - Настройка обновлена: broadcast_filter
+[2026-02-08 01:59:44,453] [INFO] [aiogram.event] - Update id=468923709 is handled. Duration 405 ms by bot id=8563518142
+[2026-02-08 01:59:45,522] [INFO] [database.requests] - Настройка обновлена: broadcast_filter
+[2026-02-08 01:59:45,877] [INFO] [aiogram.event] - Update id=468923710 is handled. Duration 366 ms by bot id=8563518142
+[2026-02-08 01:59:47,829] [INFO] [aiogram.event] - Update id=468923711 is handled. Duration 170 ms by bot id=8563518142
+[2026-02-08 01:59:57,080] [INFO] [database.requests] - Настройка обновлена: broadcast_filter
+[2026-02-08 01:59:57,216] [INFO] [aiogram.event] - Update id=468923712 is not handled. Duration 146 ms by bot id=8563518142
+[2026-02-08 01:59:57,216] [ERROR] [aiogram.event] - Cause exception while process update id=468923712 by bot id=8563518142
+TelegramBadRequest: Telegram server says - Bad Request: message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message
+Traceback (most recent call last):
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 320, in _process_update
+    response = await self.feed_update(bot, update, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 164, in feed_update
+    response = await self.update.wrap_outer_middleware(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\error.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\user_context.py", line 58, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\fsm\middleware.py", line 43, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 71, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 283, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 161, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 153, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 189, in _propagate_event
+    response = await router.propagate_event(update_type=update_type, event=event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 161, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 153, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 189, in _propagate_event
+    response = await router.propagate_event(update_type=update_type, event=event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 161, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 153, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 181, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 71, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\Суетной-ПК\Desktop\555\bot\handlers\admin\broadcast.py", line 268, in broadcast_set_filter
+    await callback.message.edit_text(
+    ...<3 lines>...
+    )
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\methods\base.py", line 82, in emit
+    return await bot(self)
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\client\bot.py", line 484, in __call__
+    return await self.session(self, method, timeout=request_timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\client\session\base.py", line 259, in __call__
+    return cast(TelegramType, await middleware(bot, method))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Суетной-ПК\Desktop\555\bot\middlewares\parse_mode_fallback.py", line 34, in make_request
+    return await super().make_request(bot, method, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\client\session\aiohttp.py", line 177, in make_request
+    response = self.check_response(
+        bot=bot,
+    ...<2 lines>...
+        content=raw_result,
+    )
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\client\session\base.py", line 121, in check_response
+    raise TelegramBadRequest(method=method, message=description)
+aiogram.exceptions.TelegramBadRequest: Telegram server says - Bad Request: message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message
+[2026-02-08 02:00:01,638] [INFO] [aiogram.event] - Update id=468923713 is handled. Duration 246 ms by bot id=8563518142
+[2026-02-08 02:00:04,845] [INFO] [aiogram.event] - Update id=468923714 is handled. Duration 218 ms by bot id=8563518142
+[2026-02-08 02:00:07,755] [INFO] [aiogram.event] - Update id=468923715 is handled. Duration 288 ms by bot id=8563518142
+[2026-02-08 02:00:09,855] [INFO] [database.requests] - Настройка обновлена: broadcast_message
+[2026-02-08 02:00:10,233] [INFO] [aiogram.event] - Update id=468923716 is handled. Duration 420 ms by bot id=8563518142
+[2026-02-08 02:00:11,985] [INFO] [database.requests] - Настройка обновлена: broadcast_filter
+[2026-02-08 02:00:12,163] [INFO] [aiogram.event] - Update id=468923717 is not handled. Duration 191 ms by bot id=8563518142
+[2026-02-08 02:00:12,164] [ERROR] [aiogram.event] - Cause exception while process update id=468923717 by bot id=8563518142
+TelegramBadRequest: Telegram server says - Bad Request: message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message
+Traceback (most recent call last):
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 320, in _process_update
+    response = await self.feed_update(bot, update, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 164, in feed_update
+    response = await self.update.wrap_outer_middleware(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\error.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\user_context.py", line 58, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\fsm\middleware.py", line 43, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 71, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 283, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 161, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 153, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 189, in _propagate_event
+    response = await router.propagate_event(update_type=update_type, event=event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 161, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 153, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 189, in _propagate_event
+    response = await router.propagate_event(update_type=update_type, event=event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 161, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 153, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 181, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 71, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\Суетной-ПК\Desktop\555\bot\handlers\admin\broadcast.py", line 268, in broadcast_set_filter
+    await callback.message.edit_text(
+    ...<3 lines>...
+    )
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\methods\base.py", line 82, in emit
+    return await bot(self)
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\client\bot.py", line 484, in __call__
+    return await self.session(self, method, timeout=request_timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\client\session\base.py", line 259, in __call__
+    return cast(TelegramType, await middleware(bot, method))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Суетной-ПК\Desktop\555\bot\middlewares\parse_mode_fallback.py", line 34, in make_request
+    return await super().make_request(bot, method, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\client\session\aiohttp.py", line 177, in make_request
+    response = self.check_response(
+        bot=bot,
+    ...<2 lines>...
+        content=raw_result,
+    )
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\client\session\base.py", line 121, in check_response
+    raise TelegramBadRequest(method=method, message=description)
+aiogram.exceptions.TelegramBadRequest: Telegram server says - Bad Request: message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message
+[2026-02-08 02:00:14,490] [INFO] [aiogram.event] - Update id=468923718 is handled. Duration 284 ms by bot id=8563518142
+[2026-02-08 02:00:15,615] [INFO] [database.requests] - Настройка обновлена: broadcast_in_progress
+[2026-02-08 02:00:16,759] [INFO] [database.requests] - Настройка обновлена: broadcast_in_progress
+[2026-02-08 02:00:17,021] [INFO] [aiogram.event] - Update id=468923719 is handled. Duration 1418 ms by bot id=8563518142
+[2026-02-08 02:00:21,469] [INFO] [aiogram.event] - Update id=468923720 is handled. Duration 281 ms by bot id=8563518142
+[2026-02-08 02:00:23,710] [INFO] [aiogram.event] - Update id=468923721 is handled. Duration 307 ms by bot id=8563518142
+[2026-02-08 02:00:48,054] [INFO] [aiogram.event] - Update id=468923722 is handled. Duration 279 ms by bot id=8563518142
+[2026-02-08 02:00:50,262] [INFO] [aiogram.event] - Update id=468923723 is handled. Duration 284 ms by bot id=8563518142
+[2026-02-08 02:00:52,464] [INFO] [aiogram.event] - Update id=468923724 is handled. Duration 290 ms by bot id=8563518142
+[2026-02-08 02:00:53,209] [INFO] [aiogram.event] - Update id=468923725 is handled. Duration 294 ms by bot id=8563518142
+[2026-02-08 02:00:56,467] [INFO] [aiogram.event] - Update id=468923726 is handled. Duration 283 ms by bot id=8563518142
+[2026-02-08 02:01:37,381] [INFO] [aiogram.event] - Update id=468923727 is handled. Duration 316 ms by bot id=8563518142
+[2026-02-08 02:01:38,613] [INFO] [aiogram.event] - Update id=468923728 is handled. Duration 281 ms by bot id=8563518142
+[2026-02-08 02:01:40,579] [INFO] [aiogram.event] - Update id=468923729 is handled. Duration 286 ms by bot id=8563518142
+[2026-02-08 02:01:41,409] [INFO] [aiogram.event] - Update id=468923730 is handled. Duration 283 ms by bot id=8563518142
+[2026-02-08 02:02:17,265] [INFO] [aiogram.event] - Update id=468923731 is handled. Duration 259 ms by bot id=8563518142
+[2026-02-08 02:02:18,682] [INFO] [aiogram.event] - Update id=468923732 is handled. Duration 266 ms by bot id=8563518142
+[2026-02-08 02:02:20,448] [INFO] [aiogram.event] - Update id=468923733 is handled. Duration 303 ms by bot id=8563518142
+[2026-02-08 02:02:22,244] [INFO] [aiogram.event] - Update id=468923734 is handled. Duration 267 ms by bot id=8563518142
+[2026-02-08 02:02:23,940] [INFO] [aiogram.event] - Update id=468923735 is handled. Duration 260 ms by bot id=8563518142
+[2026-02-08 02:02:27,809] [INFO] [aiogram.event] - Update id=468923736 is handled. Duration 298 ms by bot id=8563518142
+[2026-02-08 02:02:37,951] [INFO] [aiogram.event] - Update id=468923737 is handled. Duration 323 ms by bot id=8563518142
+[2026-02-08 02:02:52,146] [INFO] [aiogram.event] - Update id=468923738 is handled. Duration 273 ms by bot id=8563518142
+[2026-02-08 02:03:02,430] [INFO] [aiogram.event] - Update id=468923739 is handled. Duration 278 ms by bot id=8563518142
+[2026-02-08 02:03:07,791] [INFO] [aiogram.event] - Update id=468923740 is handled. Duration 274 ms by bot id=8563518142
+[2026-02-08 02:03:14,271] [INFO] [bot.services.vpn_api] - Авторизация на Германия...
+[2026-02-08 02:03:14,621] [INFO] [aiogram.event] - Update id=468923741 is handled. Duration 620 ms by bot id=8563518142
+[2026-02-08 02:03:22,701] [INFO] [aiogram.event] - Update id=468923742 is handled. Duration 291 ms by bot id=8563518142
+[2026-02-08 02:03:25,693] [INFO] [aiogram.event] - Update id=468923743 is handled. Duration 284 ms by bot id=8563518142
+[2026-02-08 02:03:27,615] [INFO] [aiogram.event] - Update id=468923744 is handled. Duration 297 ms by bot id=8563518142
+[2026-02-08 02:03:30,116] [INFO] [aiogram.event] - Update id=468923745 is handled. Duration 281 ms by bot id=8563518142
+[2026-02-08 02:03:31,015] [INFO] [aiogram.event] - Update id=468923746 is handled. Duration 283 ms by bot id=8563518142
+[2026-02-08 02:03:32,195] [INFO] [aiogram.event] - Update id=468923747 is handled. Duration 288 ms by bot id=8563518142
+[2026-02-08 02:03:34,323] [INFO] [aiogram.event] - Update id=468923748 is handled. Duration 151 ms by bot id=8563518142
+[2026-02-08 02:04:47,981] [INFO] [aiogram.event] - Update id=468923749 is handled. Duration 354 ms by bot id=8563518142
+[2026-02-08 02:04:48,771] [INFO] [aiogram.event] - Update id=468923750 is handled. Duration 289 ms by bot id=8563518142
+[2026-02-08 02:04:49,543] [INFO] [aiogram.event] - Update id=468923751 is handled. Duration 290 ms by bot id=8563518142
+[2026-02-08 02:04:51,376] [INFO] [aiogram.event] - Update id=468923752 is handled. Duration 406 ms by bot id=8563518142
+[2026-02-08 02:05:12,272] [INFO] [aiogram.event] - Update id=468923753 is handled. Duration 270 ms by bot id=8563518142
+[2026-02-08 02:05:13,958] [INFO] [aiogram.event] - Update id=468923754 is handled. Duration 265 ms by bot id=8563518142
+[2026-02-08 02:05:16,039] [INFO] [database.requests] - Настройка обновлена: stars_enabled
+[2026-02-08 02:05:16,514] [INFO] [aiogram.event] - Update id=468923755 is handled. Duration 481 ms by bot id=8563518142
+[2026-02-08 02:05:19,310] [INFO] [aiogram.event] - Update id=468923756 is handled. Duration 333 ms by bot id=8563518142
+[2026-02-08 02:05:23,411] [INFO] [aiogram.event] - Update id=468923757 is handled. Duration 280 ms by bot id=8563518142
+[2026-02-08 02:05:24,963] [INFO] [aiogram.event] - Update id=468923758 is handled. Duration 275 ms by bot id=8563518142
+[2026-02-08 02:05:25,752] [INFO] [aiogram.event] - Update id=468923759 is handled. Duration 338 ms by bot id=8563518142
+[2026-02-08 02:05:26,925] [INFO] [aiogram.event] - Update id=468923760 is handled. Duration 287 ms by bot id=8563518142
+[2026-02-08 02:05:28,998] [INFO] [aiogram.event] - Update id=468923761 is handled. Duration 968 ms by bot id=8563518142
+[2026-02-08 02:05:31,120] [INFO] [aiogram.event] - Update id=468923762 is handled. Duration 321 ms by bot id=8563518142
+[2026-02-08 02:05:32,659] [INFO] [aiogram.event] - Update id=468923763 is handled. Duration 277 ms by bot id=8563518142
+[2026-02-08 02:05:34,133] [INFO] [aiogram.event] - Update id=468923764 is handled. Duration 272 ms by bot id=8563518142
+[2026-02-08 02:05:36,853] [INFO] [aiogram.event] - Update id=468923765 is handled. Duration 706 ms by bot id=8563518142
+[2026-02-08 02:05:37,937] [INFO] [aiogram.event] - Update id=468923766 is handled. Duration 273 ms by bot id=8563518142
+[2026-02-08 02:05:55,026] [INFO] [aiogram.event] - Update id=468923767 is handled. Duration 268 ms by bot id=8563518142
+[2026-02-08 02:06:11,973] [INFO] [aiogram.event] - Update id=468923768 is handled. Duration 369 ms by bot id=8563518142
+[2026-02-08 02:06:46,632] [INFO] [aiogram.event] - Update id=468923769 is handled. Duration 276 ms by bot id=8563518142
+[2026-02-08 02:06:51,731] [INFO] [aiogram.event] - Update id=468923770 is handled. Duration 280 ms by bot id=8563518142
+[2026-02-08 02:06:52,979] [INFO] [database.requests] - Добавлен тариф: ⭐️1 месяц (ID: 2)
+[2026-02-08 02:06:53,648] [INFO] [aiogram.event] - Update id=468923771 is handled. Duration 677 ms by bot id=8563518142
+[2026-02-08 02:06:57,193] [INFO] [aiogram.event] - Update id=468923772 is handled. Duration 275 ms by bot id=8563518142
+[2026-02-08 02:07:00,338] [INFO] [aiogram.event] - Update id=468923773 is handled. Duration 288 ms by bot id=8563518142
+[2026-02-08 02:07:01,663] [INFO] [aiogram.event] - Update id=468923774 is handled. Duration 315 ms by bot id=8563518142
+[2026-02-08 02:07:02,703] [INFO] [database.requests] - Создан pending order: 001 (id=1, user=1, type=stars)
+[2026-02-08 02:07:03,292] [INFO] [aiogram.event] - Update id=468923775 is handled. Duration 623 ms by bot id=8563518142
+[2026-02-08 02:07:09,936] [INFO] [aiogram.event] - Update id=468923776 is handled. Duration 174 ms by bot id=8563518142
+[2026-02-08 02:08:00,344] [INFO] [aiogram.event] - Update id=468923777 is handled. Duration 284 ms by bot id=8563518142
+[2026-02-08 02:08:03,995] [INFO] [aiogram.event] - Update id=468923778 is handled. Duration 273 ms by bot id=8563518142
+[2026-02-08 02:08:05,258] [INFO] [aiogram.event] - Update id=468923779 is handled. Duration 277 ms by bot id=8563518142
+[2026-02-08 02:08:06,409] [INFO] [aiogram.event] - Update id=468923780 is handled. Duration 373 ms by bot id=8563518142
+[2026-02-08 02:08:08,327] [INFO] [aiogram.event] - Update id=468923781 is handled. Duration 277 ms by bot id=8563518142
+[2026-02-08 02:08:10,005] [INFO] [aiogram.event] - Update id=468923782 is handled. Duration 274 ms by bot id=8563518142
+[2026-02-08 02:08:13,043] [INFO] [aiogram.event] - Update id=468923783 is handled. Duration 345 ms by bot id=8563518142
+[2026-02-08 02:08:14,247] [INFO] [bot.handlers.admin.system] - 🛑 Бот остановлен администратором 7299799719
+[2026-02-08 02:08:15,252] [INFO] [aiogram.event] - Update id=468923784 is not handled. Duration 1322 ms by bot id=8563518142
+[2026-02-08 02:08:15,253] [INFO] [aiogram.dispatcher] - Polling stopped
+[2026-02-08 02:08:15,253] [INFO] [__main__] - 🛑 Бот останавливается...
+[2026-02-08 02:08:15,253] [INFO] [__main__] - ✅ Бот остановлен
+[2026-02-08 02:08:15,254] [INFO] [bot.services.scheduler] - Планировщик обновлений остановлен
+[2026-02-08 02:08:15,254] [INFO] [bot.services.scheduler] - Планировщик ежедневных задач остановлен
+[2026-02-08 02:08:15,254] [INFO] [aiogram.dispatcher] - Polling stopped for bot @biotfd_bot id=8563518142 - '1322t3tedw'
+[2026-02-08 02:08:15,519] [INFO] [__main__] - Получен сигнал остановки
+[2026-02-08 02:08:15,588] [ERROR] [asyncio] - Task exception was never retrieved
+future: <Task finished name='Task-362' coro=<Dispatcher._process_update() done, defined at C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py:303> exception=SystemExit(0)>
+Traceback (most recent call last):
+  File "C:\Users\Суетной-ПК\Desktop\555\main.py", line 115, in <module>
+    asyncio.run(main())
+    ~~~~~~~~~~~^^^^^^^^
+  File "C:\Program Files\Python313\Lib\asyncio\runners.py", line 195, in run
+    return runner.run(main)
+           ~~~~~~~~~~^^^^^^
+  File "C:\Program Files\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Program Files\Python313\Lib\asyncio\base_events.py", line 712, in run_until_complete
+    self.run_forever()
+    ~~~~~~~~~~~~~~~~^^
+  File "C:\Program Files\Python313\Lib\asyncio\base_events.py", line 683, in run_forever
+    self._run_once()
+    ~~~~~~~~~~~~~~^^
+  File "C:\Program Files\Python313\Lib\asyncio\base_events.py", line 2050, in _run_once
+    handle._run()
+    ~~~~~~~~~~~^^
+  File "C:\Program Files\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 320, in _process_update
+    response = await self.feed_update(bot, update, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 164, in feed_update
+    response = await self.update.wrap_outer_middleware(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\error.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\user_context.py", line 58, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\fsm\middleware.py", line 43, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 71, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 283, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 161, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 153, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 189, in _propagate_event
+    response = await router.propagate_event(update_type=update_type, event=event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 161, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 153, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 189, in _propagate_event
+    response = await router.propagate_event(update_type=update_type, event=event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 161, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 153, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 181, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 71, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\Суетной-ПК\Desktop\555\bot\handlers\admin\system.py", line 440, in stop_bot_confirmed
+    sys.exit(0)
+    ~~~~~~~~^^^
+SystemExit: 0
+[2026-02-08 02:08:29,579] [INFO] [__main__] - 🚀 Бот запускается...
+[2026-02-08 02:08:29,584] [INFO] [bot.services.scheduler] - 🕐 Планировщик ежедневных задач запущен
+[2026-02-08 02:08:29,586] [INFO] [bot.services.scheduler] - Следующий запуск задач через 0ч 51м
+[2026-02-08 02:08:29,587] [INFO] [bot.services.scheduler] - 🕐 Планировщик обновлений запущен
+[2026-02-08 02:08:29,589] [INFO] [bot.services.scheduler] - Следующая проверка обновлений через 9ч 51м
+[2026-02-08 02:08:29,703] [INFO] [__main__] - ✅ Бот запущен: @biotfd_bot
+[2026-02-08 02:08:29,704] [INFO] [aiogram.dispatcher] - Start polling
+[2026-02-08 02:08:29,824] [INFO] [aiogram.dispatcher] - Run polling for bot @biotfd_bot id=8563518142 - '1322t3tedw'
+[2026-02-08 02:08:34,310] [INFO] [aiogram.event] - Update id=468923785 is handled. Duration 676 ms by bot id=8563518142
+[2026-02-08 02:08:35,825] [INFO] [aiogram.event] - Update id=468923786 is handled. Duration 348 ms by bot id=8563518142
+[2026-02-08 02:08:37,557] [INFO] [aiogram.event] - Update id=468923787 is handled. Duration 284 ms by bot id=8563518142
+[2026-02-08 02:08:39,077] [INFO] [aiogram.event] - Update id=468923788 is handled. Duration 263 ms by bot id=8563518142
+[2026-02-08 02:08:40,170] [INFO] [aiogram.event] - Update id=468923789 is handled. Duration 300 ms by bot id=8563518142
+[2026-02-08 02:08:41,572] [INFO] [aiogram.event] - Update id=468923790 is handled. Duration 357 ms by bot id=8563518142
+[2026-02-08 02:08:42,646] [INFO] [aiogram.event] - Update id=468923791 is handled. Duration 294 ms by bot id=8563518142
+[2026-02-08 02:08:49,837] [INFO] [aiogram.event] - Update id=468923792 is handled. Duration 260 ms by bot id=8563518142
+[2026-02-08 02:08:51,566] [INFO] [aiogram.event] - Update id=468923793 is handled. Duration 312 ms by bot id=8563518142
+[2026-02-08 02:08:57,182] [INFO] [aiogram.event] - Update id=468923794 is handled. Duration 268 ms by bot id=8563518142
+[2026-02-08 02:08:59,197] [INFO] [aiogram.event] - Update id=468923795 is handled. Duration 299 ms by bot id=8563518142
+[2026-02-08 02:09:01,266] [INFO] [aiogram.event] - Update id=468923796 is handled. Duration 316 ms by bot id=8563518142
+[2026-02-08 02:09:03,989] [INFO] [aiogram.event] - Update id=468923797 is handled. Duration 299 ms by bot id=8563518142
+[2026-02-08 02:09:12,258] [INFO] [aiogram.event] - Update id=468923798 is handled. Duration 336 ms by bot id=8563518142
+[2026-02-08 02:09:14,165] [INFO] [aiogram.event] - Update id=468923799 is handled. Duration 298 ms by bot id=8563518142
+[2026-02-08 02:09:15,398] [INFO] [aiogram.event] - Update id=468923800 is handled. Duration 262 ms by bot id=8563518142
+[2026-02-08 02:09:16,758] [INFO] [aiogram.event] - Update id=468923801 is handled. Duration 311 ms by bot id=8563518142
+[2026-02-08 02:09:18,308] [INFO] [aiogram.event] - Update id=468923802 is handled. Duration 325 ms by bot id=8563518142
+[2026-02-08 02:09:22,801] [INFO] [aiogram.event] - Update id=468923803 is handled. Duration 298 ms by bot id=8563518142
+[2026-02-08 02:09:23,568] [INFO] [aiogram.event] - Update id=468923804 is handled. Duration 267 ms by bot id=8563518142
+[2026-02-08 02:09:28,550] [INFO] [aiogram.event] - Update id=468923805 is handled. Duration 297 ms by bot id=8563518142
+[2026-02-08 02:09:32,152] [INFO] [aiogram.event] - Update id=468923806 is handled. Duration 176 ms by bot id=8563518142
+[2026-02-08 02:09:41,035] [INFO] [aiogram.event] - Update id=468923807 is handled. Duration 286 ms by bot id=8563518142
+[2026-02-08 02:09:42,926] [INFO] [aiogram.event] - Update id=468923808 is handled. Duration 287 ms by bot id=8563518142
+[2026-02-08 02:21:26,698] [INFO] [aiogram.event] - Update id=468923809 is handled. Duration 331 ms by bot id=8563518142
+[2026-02-08 02:21:29,024] [INFO] [database.requests] - Настройка обновлена: broadcast_filter
+[2026-02-08 02:21:29,413] [INFO] [aiogram.event] - Update id=468923810 is handled. Duration 399 ms by bot id=8563518142
+[2026-02-08 02:21:35,573] [INFO] [database.requests] - Настройка обновлена: broadcast_filter
+[2026-02-08 02:21:35,906] [INFO] [aiogram.event] - Update id=468923811 is handled. Duration 345 ms by bot id=8563518142
+[2026-02-08 02:21:39,209] [INFO] [aiogram.event] - Update id=468923812 is handled. Duration 313 ms by bot id=8563518142
+[2026-02-08 02:21:46,222] [INFO] [aiogram.event] - Update id=468923813 is handled. Duration 272 ms by bot id=8563518142
+[2026-02-08 02:21:51,738] [INFO] [aiogram.event] - Update id=468923814 is handled. Duration 317 ms by bot id=8563518142
+[2026-02-08 02:21:54,748] [INFO] [aiogram.event] - Update id=468923815 is handled. Duration 273 ms by bot id=8563518142
+[2026-02-08 02:27:14,272] [INFO] [aiogram.event] - Update id=468923816 is handled. Duration 764 ms by bot id=8563518142
+[2026-02-08 02:27:15,792] [INFO] [aiogram.event] - Update id=468923817 is handled. Duration 310 ms by bot id=8563518142
+[2026-02-08 02:27:38,591] [INFO] [aiogram.event] - Update id=468923818 is handled. Duration 288 ms by bot id=8563518142
+[2026-02-08 02:27:46,473] [INFO] [aiogram.event] - Update id=468923819 is handled. Duration 892 ms by bot id=8563518142
+[2026-02-08 02:33:38,670] [INFO] [aiogram.event] - Update id=468923820 is handled. Duration 296 ms by bot id=8563518142
+[2026-02-08 02:33:41,425] [INFO] [aiogram.event] - Update id=468923821 is handled. Duration 265 ms by bot id=8563518142
+[2026-02-08 02:33:42,720] [INFO] [aiogram.event] - Update id=468923822 is handled. Duration 292 ms by bot id=8563518142
+[2026-02-08 02:33:46,073] [INFO] [aiogram.event] - Update id=468923823 is handled. Duration 247 ms by bot id=8563518142
+[2026-02-08 02:33:48,618] [INFO] [aiogram.event] - Update id=468923824 is handled. Duration 283 ms by bot id=8563518142
+[2026-02-08 02:33:50,438] [INFO] [aiogram.event] - Update id=468923825 is handled. Duration 244 ms by bot id=8563518142
+[2026-02-08 02:33:51,467] [INFO] [aiogram.event] - Update id=468923826 is handled. Duration 463 ms by bot id=8563518142
+[2026-02-08 02:33:59,418] [INFO] [aiogram.event] - Update id=468923827 is handled. Duration 247 ms by bot id=8563518142
+[2026-02-08 02:34:00,610] [INFO] [aiogram.event] - Update id=468923828 is handled. Duration 273 ms by bot id=8563518142
+[2026-02-08 02:34:03,667] [INFO] [aiogram.event] - Update id=468923829 is handled. Duration 252 ms by bot id=8563518142
+[2026-02-08 02:34:06,182] [INFO] [aiogram.event] - Update id=468923830 is handled. Duration 348 ms by bot id=8563518142
+[2026-02-08 02:34:07,356] [INFO] [aiogram.event] - Update id=468923831 is handled. Duration 248 ms by bot id=8563518142
+[2026-02-08 02:34:09,231] [INFO] [aiogram.event] - Update id=468923832 is handled. Duration 284 ms by bot id=8563518142
+[2026-02-08 02:34:10,695] [INFO] [aiogram.event] - Update id=468923833 is handled. Duration 246 ms by bot id=8563518142
+[2026-02-08 02:34:11,538] [INFO] [aiogram.event] - Update id=468923834 is handled. Duration 287 ms by bot id=8563518142
+[2026-02-08 02:35:23,926] [INFO] [aiogram.event] - Update id=468923835 is handled. Duration 329 ms by bot id=8563518142
+[2026-02-08 02:35:25,373] [INFO] [aiogram.event] - Update id=468923836 is handled. Duration 263 ms by bot id=8563518142
+[2026-02-08 02:35:27,998] [INFO] [aiogram.event] - Update id=468923837 is handled. Duration 136 ms by bot id=8563518142
+[2026-02-08 02:35:29,762] [INFO] [aiogram.event] - Update id=468923838 is handled. Duration 127 ms by bot id=8563518142
+[2026-02-08 02:35:30,522] [INFO] [aiogram.event] - Update id=468923839 is handled. Duration 144 ms by bot id=8563518142
+[2026-02-08 02:35:39,469] [INFO] [aiogram.event] - Update id=468923840 is handled. Duration 261 ms by bot id=8563518142
+[2026-02-08 02:35:40,442] [INFO] [aiogram.event] - Update id=468923841 is handled. Duration 317 ms by bot id=8563518142
+[2026-02-08 02:36:36,016] [INFO] [aiogram.event] - Update id=468923842 is handled. Duration 292 ms by bot id=8563518142
+[2026-02-08 02:36:37,379] [INFO] [aiogram.event] - Update id=468923843 is handled. Duration 265 ms by bot id=8563518142
+[2026-02-08 02:36:39,473] [INFO] [aiogram.event] - Update id=468923844 is handled. Duration 290 ms by bot id=8563518142
+[2026-02-08 02:36:41,407] [INFO] [aiogram.event] - Update id=468923845 is handled. Duration 265 ms by bot id=8563518142
+[2026-02-08 02:36:42,840] [INFO] [aiogram.event] - Update id=468923846 is handled. Duration 295 ms by bot id=8563518142
+[2026-02-08 02:36:43,990] [INFO] [aiogram.event] - Update id=468923847 is handled. Duration 297 ms by bot id=8563518142
+[2026-02-08 02:36:44,839] [INFO] [aiogram.event] - Update id=468923848 is handled. Duration 317 ms by bot id=8563518142
+[2026-02-08 02:36:48,289] [INFO] [aiogram.event] - Update id=468923849 is handled. Duration 260 ms by bot id=8563518142
+[2026-02-08 02:36:49,260] [INFO] [aiogram.event] - Update id=468923850 is handled. Duration 293 ms by bot id=8563518142
+[2026-02-08 02:36:50,126] [INFO] [aiogram.event] - Update id=468923851 is handled. Duration 261 ms by bot id=8563518142
+[2026-02-08 02:36:50,898] [INFO] [aiogram.event] - Update id=468923852 is handled. Duration 270 ms by bot id=8563518142
+[2026-02-08 02:36:51,802] [INFO] [aiogram.event] - Update id=468923853 is handled. Duration 398 ms by bot id=8563518142
+[2026-02-08 02:36:55,489] [INFO] [aiogram.event] - Update id=468923854 is handled. Duration 294 ms by bot id=8563518142
+[2026-02-08 02:36:57,387] [INFO] [aiogram.event] - Update id=468923855 is handled. Duration 264 ms by bot id=8563518142
+[2026-02-08 02:36:58,183] [INFO] [aiogram.event] - Update id=468923856 is handled. Duration 316 ms by bot id=8563518142
+[2026-02-08 02:36:59,664] [INFO] [aiogram.event] - Update id=468923857 is handled. Duration 268 ms by bot id=8563518142
+[2026-02-08 02:37:01,057] [INFO] [aiogram.event] - Update id=468923858 is handled. Duration 299 ms by bot id=8563518142
+[2026-02-08 02:38:23,203] [INFO] [database.requests] - Новый пользователь: 5273455353 (@None)
+[2026-02-08 02:38:23,461] [INFO] [aiogram.event] - Update id=468923859 is handled. Duration 265 ms by bot id=8563518142
+[2026-02-08 02:38:25,963] [INFO] [aiogram.event] - Update id=468923860 is handled. Duration 296 ms by bot id=8563518142
+[2026-02-08 02:38:27,790] [INFO] [aiogram.event] - Update id=468923861 is handled. Duration 263 ms by bot id=8563518142
+[2026-02-08 02:38:29,082] [INFO] [database.requests] - Создан pending order: 002 (id=2, user=2, type=stars)
+[2026-02-08 02:38:29,632] [INFO] [aiogram.event] - Update id=468923862 is handled. Duration 585 ms by bot id=8563518142
+[2026-02-08 02:38:36,541] [INFO] [aiogram.event] - Update id=468923863 is handled. Duration 617 ms by bot id=8563518142
+[2026-02-08 02:38:38,396] [INFO] [aiogram.event] - Update id=468923864 is handled. Duration 309 ms by bot id=8563518142
+[2026-02-08 02:38:39,970] [INFO] [aiogram.event] - Update id=468923865 is handled. Duration 269 ms by bot id=8563518142
+[2026-02-08 02:38:41,512] [INFO] [aiogram.event] - Update id=468923866 is handled. Duration 755 ms by bot id=8563518142
+[2026-02-08 02:38:44,852] [INFO] [aiogram.event] - Update id=468923867 is handled. Duration 272 ms by bot id=8563518142
+[2026-02-08 02:38:49,230] [INFO] [aiogram.event] - Update id=468923868 is handled. Duration 259 ms by bot id=8563518142
+[2026-02-08 02:38:50,267] [INFO] [aiogram.event] - Update id=468923869 is handled. Duration 292 ms by bot id=8563518142
+[2026-02-08 02:38:51,799] [INFO] [aiogram.event] - Update id=468923870 is handled. Duration 829 ms by bot id=8563518142
+[2026-02-08 02:38:52,727] [INFO] [aiogram.event] - Update id=468923871 is handled. Duration 300 ms by bot id=8563518142
+[2026-02-08 02:47:53,293] [INFO] [aiogram.event] - Update id=468923872 is handled. Duration 538 ms by bot id=8563518142
+[2026-02-08 02:47:54,264] [INFO] [aiogram.event] - Update id=468923873 is handled. Duration 333 ms by bot id=8563518142
+[2026-02-08 02:47:55,678] [INFO] [aiogram.event] - Update id=468923874 is handled. Duration 426 ms by bot id=8563518142
+[2026-02-08 02:47:57,401] [INFO] [aiogram.event] - Update id=468923875 is handled. Duration 336 ms by bot id=8563518142
+[2026-02-08 02:59:59,603] [INFO] [bot.services.scheduler] - 📊 Запуск отправки суточной статистики...
+[2026-02-08 02:59:59,779] [INFO] [bot.services.scheduler] - Статистика отправлена админу 7299799719
+[2026-02-08 02:59:59,780] [INFO] [bot.services.scheduler] - ✅ Суточная статистика отправлена
+[2026-02-08 03:02:50,046] [ERROR] [aiogram.dispatcher] - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientOSError: [WinError 1236] Подключение к сети было разорвано локальной системой
+[2026-02-08 03:02:50,047] [WARNING] [aiogram.dispatcher] - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8563518142)
+[2026-02-08 03:03:01,287] [INFO] [aiogram.dispatcher] - Connection established (tryings = 1, bot id = 8563518142)
+[2026-02-08 03:04:59,796] [INFO] [bot.services.scheduler] - 📦 Запуск создания и отправки бэкапа...
+[2026-02-08 03:04:59,829] [INFO] [bot.services.scheduler] - Добавлен в архив: vpn_bot.db (102400 байт)
+[2026-02-08 03:05:00,132] [INFO] [bot.services.scheduler] - Бэкап отправлен админу 7299799719
+[2026-02-08 03:05:00,133] [INFO] [bot.services.scheduler] - ✅ Бэкап отправлен (4390 байт)
+[2026-02-08 03:08:41,139] [INFO] [aiogram.event] - Update id=468923876 is handled. Duration 133 ms by bot id=8563518142
+[2026-02-08 03:08:44,535] [INFO] [aiogram.event] - Update id=468923877 is handled. Duration 198 ms by bot id=8563518142
+[2026-02-08 03:09:00,062] [INFO] [aiogram.event] - Update id=468923878 is handled. Duration 195 ms by bot id=8563518142
+[2026-02-08 03:09:02,016] [INFO] [database.requests] - Создан pending order: 003 (id=3, user=1, type=stars)
+[2026-02-08 03:09:02,397] [INFO] [aiogram.event] - Update id=468923879 is handled. Duration 417 ms by bot id=8563518142
+[2026-02-08 03:10:00,140] [INFO] [bot.services.scheduler] - ⏳ Запуск проверки истекающих ключей...
+[2026-02-08 03:10:00,144] [INFO] [bot.services.scheduler] - Нет ключей требующих уведомления
+[2026-02-08 03:10:56,710] [INFO] [aiogram.event] - Update id=468923880 is handled. Duration 529 ms by bot id=8563518142
+[2026-02-08 03:11:00,157] [INFO] [bot.services.scheduler] - Следующий запуск задач через 23ч 48м
+[2026-02-08 03:11:02,888] [INFO] [aiogram.event] - Update id=468923881 is handled. Duration 738 ms by bot id=8563518142
+[2026-02-08 03:11:04,299] [INFO] [aiogram.event] - Update id=468923882 is handled. Duration 196 ms by bot id=8563518142
+[2026-02-08 03:12:51,008] [INFO] [aiogram.event] - Update id=468923883 is handled. Duration 194 ms by bot id=8563518142
+[2026-02-08 03:12:55,433] [INFO] [aiogram.event] - Update id=468923884 is handled. Duration 268 ms by bot id=8563518142
+[2026-02-08 03:12:56,679] [INFO] [aiogram.event] - Update id=468923885 is handled. Duration 206 ms by bot id=8563518142
+[2026-02-08 03:13:04,737] [INFO] [aiogram.event] - Update id=468923886 is handled. Duration 196 ms by bot id=8563518142
+[2026-02-08 03:13:05,722] [INFO] [aiogram.event] - Update id=468923887 is handled. Duration 182 ms by bot id=8563518142
+[2026-02-08 03:13:08,953] [INFO] [aiogram.event] - Update id=468923888 is handled. Duration 180 ms by bot id=8563518142
+[2026-02-08 03:13:10,358] [INFO] [aiogram.event] - Update id=468923889 is handled. Duration 198 ms by bot id=8563518142
+[2026-02-08 03:13:12,051] [INFO] [aiogram.event] - Update id=468923890 is handled. Duration 200 ms by bot id=8563518142
+[2026-02-08 03:13:13,386] [INFO] [aiogram.event] - Update id=468923891 is handled. Duration 505 ms by bot id=8563518142
+[2026-02-08 03:13:14,412] [INFO] [aiogram.event] - Update id=468923892 is handled. Duration 174 ms by bot id=8563518142
+[2026-02-08 03:13:15,909] [INFO] [aiogram.event] - Update id=468923893 is handled. Duration 247 ms by bot id=8563518142
+[2026-02-08 03:21:45,258] [INFO] [aiogram.event] - Update id=468923894 is handled. Duration 314 ms by bot id=8563518142
+[2026-02-08 03:21:48,151] [INFO] [aiogram.event] - Update id=468923895 is handled. Duration 343 ms by bot id=8563518142
+[2026-02-08 03:21:49,303] [INFO] [aiogram.event] - Update id=468923896 is handled. Duration 177 ms by bot id=8563518142
+[2026-02-08 03:21:51,055] [INFO] [aiogram.event] - Update id=468923897 is handled. Duration 413 ms by bot id=8563518142
+[2026-02-08 03:21:54,390] [INFO] [database.requests] - Настройка обновлена: broadcast_filter
+[2026-02-08 03:21:54,655] [INFO] [aiogram.event] - Update id=468923898 is handled. Duration 274 ms by bot id=8563518142
+[2026-02-08 03:21:56,974] [INFO] [aiogram.event] - Update id=468923899 is handled. Duration 182 ms by bot id=8563518142
+[2026-02-08 03:21:58,487] [INFO] [aiogram.event] - Update id=468923900 is handled. Duration 279 ms by bot id=8563518142
+[2026-02-08 03:22:01,080] [INFO] [aiogram.event] - Update id=468923901 is handled. Duration 191 ms by bot id=8563518142
+[2026-02-08 03:22:25,422] [INFO] [aiogram.event] - Update id=468923902 is handled. Duration 903 ms by bot id=8563518142
+[2026-02-08 03:22:26,522] [INFO] [aiogram.event] - Update id=468923903 is handled. Duration 574 ms by bot id=8563518142
+[2026-02-08 03:26:42,492] [INFO] [aiogram.event] - Update id=468923904 is handled. Duration 774 ms by bot id=8563518142
+[2026-02-08 03:26:43,630] [INFO] [aiogram.event] - Update id=468923905 is handled. Duration 363 ms by bot id=8563518142
+[2026-02-08 03:26:44,814] [INFO] [aiogram.event] - Update id=468923906 is handled. Duration 257 ms by bot id=8563518142
+[2026-02-08 03:26:45,641] [INFO] [aiogram.event] - Update id=468923907 is handled. Duration 281 ms by bot id=8563518142
+[2026-02-08 03:26:47,064] [INFO] [aiogram.event] - Update id=468923908 is handled. Duration 270 ms by bot id=8563518142
+[2026-02-08 03:26:48,508] [INFO] [aiogram.event] - Update id=468923909 is handled. Duration 345 ms by bot id=8563518142
+[2026-02-08 03:26:55,962] [INFO] [aiogram.event] - Update id=468923910 is handled. Duration 275 ms by bot id=8563518142
+[2026-02-08 03:26:57,554] [INFO] [aiogram.event] - Update id=468923911 is handled. Duration 305 ms by bot id=8563518142
+[2026-02-08 03:27:04,739] [INFO] [aiogram.event] - Update id=468923912 is handled. Duration 271 ms by bot id=8563518142
+[2026-02-08 03:27:05,957] [INFO] [aiogram.event] - Update id=468923913 is handled. Duration 294 ms by bot id=8563518142
+[2026-02-08 03:27:08,305] [INFO] [aiogram.event] - Update id=468923914 is handled. Duration 271 ms by bot id=8563518142
+[2026-02-08 03:27:10,105] [INFO] [aiogram.event] - Update id=468923915 is handled. Duration 286 ms by bot id=8563518142
+[2026-02-08 03:27:12,093] [INFO] [aiogram.event] - Update id=468923916 is handled. Duration 279 ms by bot id=8563518142
+[2026-02-08 03:27:13,642] [INFO] [aiogram.event] - Update id=468923917 is handled. Duration 290 ms by bot id=8563518142
+[2026-02-08 03:27:19,520] [INFO] [aiogram.event] - Update id=468923918 is handled. Duration 272 ms by bot id=8563518142
+[2026-02-08 03:27:22,943] [INFO] [aiogram.event] - Update id=468923919 is handled. Duration 279 ms by bot id=8563518142
+[2026-02-08 03:27:23,948] [INFO] [aiogram.event] - Update id=468923920 is handled. Duration 322 ms by bot id=8563518142
+[2026-02-08 03:27:25,201] [INFO] [aiogram.event] - Update id=468923921 is handled. Duration 522 ms by bot id=8563518142
+[2026-02-08 03:27:26,326] [INFO] [aiogram.event] - Update id=468923922 is handled. Duration 276 ms by bot id=8563518142
+[2026-02-08 03:27:27,278] [INFO] [aiogram.event] - Update id=468923923 is handled. Duration 277 ms by bot id=8563518142
+[2026-02-08 03:27:28,097] [INFO] [aiogram.event] - Update id=468923924 is handled. Duration 295 ms by bot id=8563518142
+[2026-02-08 03:28:22,126] [INFO] [aiogram.event] - Update id=468923925 is handled. Duration 278 ms by bot id=8563518142
+[2026-02-08 03:28:23,125] [INFO] [aiogram.event] - Update id=468923926 is handled. Duration 280 ms by bot id=8563518142
+[2026-02-08 03:30:16,224] [INFO] [aiogram.event] - Update id=468923927 is handled. Duration 278 ms by bot id=8563518142
+[2026-02-08 03:30:18,511] [INFO] [aiogram.event] - Update id=468923928 is handled. Duration 474 ms by bot id=8563518142
+[2026-02-08 03:30:19,841] [INFO] [aiogram.event] - Update id=468923929 is handled. Duration 275 ms by bot id=8563518142
+[2026-02-08 03:31:38,297] [INFO] [aiogram.event] - Update id=468923930 is handled. Duration 262 ms by bot id=8563518142
+[2026-02-08 03:31:39,994] [INFO] [aiogram.event] - Update id=468923931 is handled. Duration 271 ms by bot id=8563518142
+[2026-02-08 03:31:42,413] [INFO] [aiogram.event] - Update id=468923932 is handled. Duration 264 ms by bot id=8563518142
+[2026-02-08 03:31:45,321] [INFO] [aiogram.event] - Update id=468923933 is handled. Duration 329 ms by bot id=8563518142
+[2026-02-08 03:31:46,398] [INFO] [aiogram.event] - Update id=468923934 is handled. Duration 265 ms by bot id=8563518142
+[2026-02-08 03:31:47,207] [INFO] [aiogram.event] - Update id=468923935 is handled. Duration 271 ms by bot id=8563518142
+[2026-02-08 03:31:48,550] [INFO] [aiogram.event] - Update id=468923936 is handled. Duration 273 ms by bot id=8563518142
+[2026-02-08 03:31:49,993] [INFO] [aiogram.event] - Update id=468923937 is handled. Duration 284 ms by bot id=8563518142
+[2026-02-08 03:31:51,868] [INFO] [aiogram.event] - Update id=468923938 is handled. Duration 269 ms by bot id=8563518142
+[2026-02-08 03:31:56,041] [INFO] [aiogram.event] - Update id=468923939 is handled. Duration 277 ms by bot id=8563518142
+[2026-02-08 03:31:57,124] [INFO] [database.requests] - Пользователь 5273455353: забанен
+[2026-02-08 03:31:57,611] [INFO] [aiogram.event] - Update id=468923940 is handled. Duration 500 ms by bot id=8563518142
+[2026-02-08 03:32:08,463] [INFO] [aiogram.event] - Update id=468923941 is handled. Duration 145 ms by bot id=8563518142
+[2026-02-08 03:32:15,157] [INFO] [aiogram.event] - Update id=468923942 is handled. Duration 284 ms by bot id=8563518142
+[2026-02-08 03:32:15,803] [INFO] [database.requests] - Пользователь 5273455353: разбанен
+[2026-02-08 03:32:16,284] [INFO] [aiogram.event] - Update id=468923943 is handled. Duration 494 ms by bot id=8563518142
+[2026-02-08 03:32:19,290] [INFO] [aiogram.event] - Update id=468923944 is handled. Duration 150 ms by bot id=8563518142
+[2026-02-08 03:32:41,043] [INFO] [aiogram.event] - Update id=468923945 is handled. Duration 268 ms by bot id=8563518142
+[2026-02-08 03:32:44,805] [INFO] [aiogram.event] - Update id=468923946 is handled. Duration 282 ms by bot id=8563518142
+[2026-02-08 03:32:46,458] [INFO] [aiogram.event] - Update id=468923947 is handled. Duration 759 ms by bot id=8563518142
+[2026-02-08 03:32:47,515] [INFO] [aiogram.event] - Update id=468923948 is handled. Duration 284 ms by bot id=8563518142
+[2026-02-08 03:32:48,557] [INFO] [aiogram.event] - Update id=468923949 is handled. Duration 238 ms by bot id=8563518142
+[2026-02-08 03:32:49,953] [INFO] [aiogram.event] - Update id=468923950 is handled. Duration 283 ms by bot id=8563518142
+[2026-02-08 03:32:51,437] [INFO] [database.requests] - Настройка обновлена: broadcast_filter
+[2026-02-08 03:32:51,768] [INFO] [aiogram.event] - Update id=468923951 is handled. Duration 341 ms by bot id=8563518142
+[2026-02-08 03:32:53,309] [INFO] [aiogram.event] - Update id=468923952 is handled. Duration 278 ms by bot id=8563518142
+[2026-02-08 03:33:04,103] [INFO] [database.requests] - Настройка обновлена: broadcast_message
+[2026-02-08 03:33:04,519] [INFO] [aiogram.event] - Update id=468923953 is handled. Duration 433 ms by bot id=8563518142
+[2026-02-08 03:33:08,336] [INFO] [aiogram.event] - Update id=468923954 is handled. Duration 297 ms by bot id=8563518142
+[2026-02-08 03:33:10,241] [INFO] [database.requests] - Настройка обновлена: broadcast_in_progress
+[2026-02-08 03:33:12,197] [INFO] [database.requests] - Настройка обновлена: broadcast_in_progress
+[2026-02-08 03:33:12,433] [INFO] [aiogram.event] - Update id=468923955 is handled. Duration 2205 ms by bot id=8563518142
+[2026-02-08 03:33:23,583] [INFO] [aiogram.event] - Update id=468923956 is handled. Duration 299 ms by bot id=8563518142
+[2026-02-08 03:33:26,001] [INFO] [aiogram.event] - Update id=468923957 is handled. Duration 254 ms by bot id=8563518142
+[2026-02-08 03:33:27,175] [INFO] [aiogram.event] - Update id=468923958 is handled. Duration 297 ms by bot id=8563518142
+[2026-02-08 03:33:28,803] [INFO] [aiogram.event] - Update id=468923959 is handled. Duration 832 ms by bot id=8563518142
+[2026-02-08 03:33:30,127] [INFO] [aiogram.event] - Update id=468923960 is handled. Duration 255 ms by bot id=8563518142
+[2026-02-08 03:33:35,002] [INFO] [aiogram.event] - Update id=468923961 is handled. Duration 279 ms by bot id=8563518142
+[2026-02-08 03:33:38,683] [INFO] [aiogram.event] - Update id=468923962 is handled. Duration 248 ms by bot id=8563518142
+[2026-02-08 03:33:40,845] [INFO] [aiogram.event] - Update id=468923963 is handled. Duration 276 ms by bot id=8563518142
+[2026-02-08 03:33:41,757] [INFO] [aiogram.event] - Update id=468923964 is handled. Duration 245 ms by bot id=8563518142
+[2026-02-08 03:37:43,199] [INFO] [aiogram.event] - Update id=468923965 is handled. Duration 269 ms by bot id=8563518142
+[2026-02-08 03:37:51,077] [WARNING] [bot.middlewares.parse_mode_fallback] - Ошибка Markdown парсинга в EditMessageText, повторяю без форматирования: Telegram server says - Bad Request: can't parse entities: Can't find end of the entity starting at byte offset 266
+[2026-02-08 03:37:51,341] [INFO] [aiogram.event] - Update id=468923966 is handled. Duration 545 ms by bot id=8563518142
+[2026-02-08 03:37:56,847] [INFO] [aiogram.event] - Update id=468923967 is handled. Duration 277 ms by bot id=8563518142
+[2026-02-08 03:37:59,795] [INFO] [aiogram.event] - Update id=468923968 is handled. Duration 285 ms by bot id=8563518142
+[2026-02-08 03:39:34,993] [INFO] [aiogram.event] - Update id=468923969 is handled. Duration 278 ms by bot id=8563518142
+[2026-02-08 03:39:48,006] [INFO] [aiogram.event] - Update id=468923970 is handled. Duration 301 ms by bot id=8563518142
+[2026-02-08 03:39:49,607] [INFO] [aiogram.event] - Update id=468923971 is handled. Duration 248 ms by bot id=8563518142
+[2026-02-08 03:39:51,532] [INFO] [aiogram.event] - Update id=468923972 is handled. Duration 287 ms by bot id=8563518142
+[2026-02-08 03:39:52,525] [INFO] [aiogram.event] - Update id=468923973 is handled. Duration 236 ms by bot id=8563518142
+[2026-02-08 03:39:53,565] [INFO] [aiogram.event] - Update id=468923974 is handled. Duration 298 ms by bot id=8563518142
+[2026-02-08 03:39:54,489] [INFO] [aiogram.event] - Update id=468923975 is handled. Duration 256 ms by bot id=8563518142
+[2026-02-08 03:39:56,161] [INFO] [aiogram.event] - Update id=468923976 is handled. Duration 294 ms by bot id=8563518142
+[2026-02-08 03:39:57,958] [INFO] [aiogram.event] - Update id=468923977 is handled. Duration 260 ms by bot id=8563518142
+[2026-02-08 03:39:59,292] [INFO] [aiogram.event] - Update id=468923978 is handled. Duration 364 ms by bot id=8563518142
+[2026-02-08 03:40:00,056] [INFO] [aiogram.event] - Update id=468923979 is handled. Duration 240 ms by bot id=8563518142
+[2026-02-08 03:40:02,776] [INFO] [aiogram.event] - Update id=468923980 is handled. Duration 291 ms by bot id=8563518142
+[2026-02-08 03:40:04,045] [INFO] [aiogram.event] - Update id=468923981 is handled. Duration 267 ms by bot id=8563518142
+[2026-02-08 03:40:05,223] [INFO] [aiogram.event] - Update id=468923982 is handled. Duration 289 ms by bot id=8563518142
+[2026-02-08 03:40:06,279] [INFO] [aiogram.event] - Update id=468923983 is handled. Duration 127 ms by bot id=8563518142
+[2026-02-08 03:40:08,647] [INFO] [aiogram.event] - Update id=468923984 is handled. Duration 282 ms by bot id=8563518142
+[2026-02-08 03:40:09,610] [INFO] [aiogram.event] - Update id=468923985 is handled. Duration 253 ms by bot id=8563518142
+[2026-02-08 03:40:13,876] [INFO] [aiogram.event] - Update id=468923986 is handled. Duration 269 ms by bot id=8563518142
+[2026-02-08 03:47:04,335] [INFO] [aiogram.event] - Update id=468923987 is handled. Duration 255 ms by bot id=8563518142
+[2026-02-08 03:47:06,843] [INFO] [aiogram.event] - Update id=468923988 is handled. Duration 342 ms by bot id=8563518142
+[2026-02-08 03:47:08,551] [INFO] [aiogram.event] - Update id=468923989 is handled. Duration 254 ms by bot id=8563518142
+[2026-02-08 03:47:10,707] [INFO] [aiogram.event] - Update id=468923990 is handled. Duration 284 ms by bot id=8563518142
+[2026-02-08 03:47:12,482] [INFO] [aiogram.event] - Update id=468923991 is handled. Duration 246 ms by bot id=8563518142
+[2026-02-08 03:47:13,899] [INFO] [aiogram.event] - Update id=468923992 is handled. Duration 731 ms by bot id=8563518142
+[2026-02-08 03:47:15,619] [INFO] [aiogram.event] - Update id=468923993 is handled. Duration 277 ms by bot id=8563518142
+[2026-02-08 03:47:17,664] [INFO] [aiogram.event] - Update id=468923994 is handled. Duration 246 ms by bot id=8563518142
+[2026-02-08 03:47:18,980] [INFO] [aiogram.event] - Update id=468923995 is handled. Duration 279 ms by bot id=8563518142
+[2026-02-08 03:47:20,871] [INFO] [aiogram.event] - Update id=468923996 is handled. Duration 258 ms by bot id=8563518142
+[2026-02-08 03:47:25,225] [INFO] [aiogram.event] - Update id=468923997 is handled. Duration 278 ms by bot id=8563518142
+[2026-02-08 03:47:27,263] [INFO] [aiogram.event] - Update id=468923998 is handled. Duration 258 ms by bot id=8563518142
+[2026-02-08 03:47:38,045] [INFO] [aiogram.event] - Update id=468923999 is handled. Duration 258 ms by bot id=8563518142
+[2026-02-08 03:47:40,096] [INFO] [aiogram.event] - Update id=468924000 is handled. Duration 712 ms by bot id=8563518142
+[2026-02-08 03:47:41,685] [INFO] [aiogram.event] - Update id=468924001 is handled. Duration 254 ms by bot id=8563518142
+[2026-02-08 03:47:42,801] [INFO] [aiogram.event] - Update id=468924002 is handled. Duration 267 ms by bot id=8563518142
+[2026-02-08 03:47:43,545] [INFO] [aiogram.event] - Update id=468924003 is handled. Duration 255 ms by bot id=8563518142
+[2026-02-08 03:49:29,561] [INFO] [aiogram.event] - Update id=468924004 is handled. Duration 269 ms by bot id=8563518142
+[2026-02-08 03:49:31,763] [INFO] [aiogram.event] - Update id=468924005 is handled. Duration 253 ms by bot id=8563518142
+[2026-02-08 03:49:32,805] [INFO] [aiogram.event] - Update id=468924006 is handled. Duration 268 ms by bot id=8563518142
+[2026-02-08 03:49:36,472] [INFO] [aiogram.event] - Update id=468924007 is handled. Duration 257 ms by bot id=8563518142
+[2026-02-08 03:49:38,287] [INFO] [aiogram.event] - Update id=468924008 is handled. Duration 262 ms by bot id=8563518142
+[2026-02-08 03:49:39,470] [INFO] [aiogram.event] - Update id=468924009 is handled. Duration 256 ms by bot id=8563518142
+[2026-02-08 03:49:40,261] [WARNING] [bot.middlewares.parse_mode_fallback] - Ошибка Markdown парсинга в EditMessageText, повторяю без форматирования: Telegram server says - Bad Request: can't parse entities: Can't find end of the entity starting at byte offset 266
+[2026-02-08 03:49:40,519] [INFO] [aiogram.event] - Update id=468924010 is handled. Duration 519 ms by bot id=8563518142
+[2026-02-08 03:49:48,219] [INFO] [aiogram.event] - Update id=468924011 is handled. Duration 262 ms by bot id=8563518142
+[2026-02-08 03:50:18,609] [INFO] [aiogram.event] - Update id=468924012 is handled. Duration 130 ms by bot id=8563518142
+[2026-02-08 03:50:21,239] [INFO] [aiogram.event] - Update id=468924013 is handled. Duration 275 ms by bot id=8563518142
+[2026-02-08 03:51:04,963] [INFO] [aiogram.event] - Update id=468924014 is handled. Duration 267 ms by bot id=8563518142
+[2026-02-08 03:51:08,118] [INFO] [aiogram.event] - Update id=468924015 is handled. Duration 278 ms by bot id=8563518142
+[2026-02-08 03:51:09,621] [INFO] [aiogram.event] - Update id=468924016 is handled. Duration 259 ms by bot id=8563518142
+[2026-02-08 03:51:11,339] [INFO] [database.requests] - Создан pending order: 004 (id=4, user=1, type=stars)
+[2026-02-08 03:51:11,878] [INFO] [aiogram.event] - Update id=468924017 is handled. Duration 562 ms by bot id=8563518142
+[2026-02-08 03:51:53,715] [INFO] [aiogram.event] - Update id=468924018 is handled. Duration 147 ms by bot id=8563518142
+[2026-02-08 03:52:36,741] [INFO] [aiogram.event] - Update id=468924019 is handled. Duration 143 ms by bot id=8563518142
+[2026-02-08 16:56:54,312] [INFO] [__main__] - 🚀 Бот запускается...
+[2026-02-08 16:56:54,467] [INFO] [bot.services.scheduler] - 🕐 Планировщик ежедневных задач запущен
+[2026-02-08 16:56:54,467] [INFO] [bot.services.scheduler] - Следующий запуск задач через 10ч 3м
+[2026-02-08 16:56:54,468] [INFO] [bot.services.scheduler] - 🕐 Планировщик обновлений запущен
+[2026-02-08 16:56:54,468] [INFO] [bot.services.scheduler] - Следующая проверка обновлений через 19ч 3м
+[2026-02-08 16:56:54,586] [INFO] [__main__] - ✅ Бот запущен: @biotfd_bot
+[2026-02-08 16:56:54,587] [INFO] [aiogram.dispatcher] - Start polling
+[2026-02-08 16:56:54,692] [INFO] [aiogram.dispatcher] - Run polling for bot @biotfd_bot id=8563518142 - '1322t3tedw'
+[2026-02-08 16:57:07,570] [INFO] [aiogram.event] - Update id=468924022 is handled. Duration 464 ms by bot id=8563518142
+[2026-02-08 16:57:26,873] [INFO] [aiogram.event] - Update id=468924023 is handled. Duration 385 ms by bot id=8563518142
+[2026-02-08 16:57:30,945] [INFO] [aiogram.event] - Update id=468924024 is handled. Duration 311 ms by bot id=8563518142
+[2026-02-08 16:57:37,506] [INFO] [aiogram.event] - Update id=468924025 is handled. Duration 301 ms by bot id=8563518142
+[2026-02-08 16:57:38,899] [INFO] [aiogram.event] - Update id=468924026 is handled. Duration 371 ms by bot id=8563518142
+[2026-02-08 16:57:42,294] [INFO] [aiogram.event] - Update id=468924027 is handled. Duration 239 ms by bot id=8563518142
+[2026-02-08 16:57:44,025] [INFO] [aiogram.event] - Update id=468924028 is handled. Duration 534 ms by bot id=8563518142
+[2026-02-08 16:57:44,914] [INFO] [aiogram.event] - Update id=468924029 is handled. Duration 296 ms by bot id=8563518142
+[2026-02-08 16:57:46,358] [INFO] [aiogram.event] - Update id=468924030 is handled. Duration 368 ms by bot id=8563518142
+[2026-02-08 16:57:48,395] [INFO] [aiogram.event] - Update id=468924031 is handled. Duration 201 ms by bot id=8563518142
+[2026-02-08 16:58:42,253] [INFO] [aiogram.dispatcher] - Polling stopped
+[2026-02-08 16:58:42,253] [INFO] [__main__] - 🛑 Бот останавливается...
+[2026-02-08 16:58:42,254] [INFO] [__main__] - ✅ Бот остановлен
+[2026-02-08 16:58:42,279] [ERROR] [aiogram.dispatcher] - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+[2026-02-08 16:58:42,280] [WARNING] [aiogram.dispatcher] - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8563518142)
+[2026-02-08 16:58:42,540] [INFO] [bot.services.scheduler] - Планировщик ежедневных задач остановлен
+[2026-02-08 16:58:42,541] [INFO] [bot.services.scheduler] - Планировщик обновлений остановлен
+[2026-02-08 16:58:42,541] [INFO] [aiogram.dispatcher] - Polling stopped for bot @biotfd_bot id=8563518142 - '1322t3tedw'
+[2026-02-08 16:58:42,543] [INFO] [__main__] - Получен сигнал остановки
+[2026-02-08 18:30:58,983] [INFO] [__main__] - 🚀 Бот запускается...
+[2026-02-08 18:30:59,104] [INFO] [bot.services.scheduler] - 🕐 Планировщик ежедневных задач запущен
+[2026-02-08 18:30:59,104] [INFO] [bot.services.scheduler] - Следующий запуск задач через 8ч 29м
+[2026-02-08 18:30:59,105] [INFO] [bot.services.scheduler] - 🕐 Планировщик обновлений запущен
+[2026-02-08 18:30:59,105] [INFO] [bot.services.scheduler] - Следующая проверка обновлений через 17ч 29м
+[2026-02-08 18:30:59,201] [INFO] [__main__] - ✅ Бот запущен: @biotfd_bot
+[2026-02-08 18:30:59,203] [INFO] [aiogram.dispatcher] - Start polling
+[2026-02-08 18:30:59,286] [INFO] [aiogram.dispatcher] - Run polling for bot @biotfd_bot id=8563518142 - '1322t3tedw'
+[2026-02-08 18:32:44,327] [INFO] [aiogram.event] - Update id=468924035 is handled. Duration 1132 ms by bot id=8563518142
+[2026-02-08 18:32:48,337] [INFO] [aiogram.event] - Update id=468924036 is handled. Duration 355 ms by bot id=8563518142
+[2026-02-08 18:32:49,360] [INFO] [aiogram.event] - Update id=468924037 is handled. Duration 307 ms by bot id=8563518142
+[2026-02-08 18:32:50,133] [INFO] [aiogram.event] - Update id=468924038 is handled. Duration 296 ms by bot id=8563518142
+[2026-02-08 18:32:51,744] [INFO] [aiogram.event] - Update id=468924039 is handled. Duration 411 ms by bot id=8563518142
+[2026-02-08 18:32:53,130] [INFO] [aiogram.event] - Update id=468924040 is handled. Duration 417 ms by bot id=8563518142
+[2026-02-08 19:16:06,002] [INFO] [aiogram.event] - Update id=468924041 is handled. Duration 499 ms by bot id=8563518142
+[2026-02-08 19:16:10,261] [INFO] [aiogram.event] - Update id=468924042 is handled. Duration 282 ms by bot id=8563518142
+[2026-02-08 19:16:13,200] [INFO] [aiogram.event] - Update id=468924043 is handled. Duration 256 ms by bot id=8563518142
+[2026-02-08 19:16:14,425] [INFO] [aiogram.event] - Update id=468924044 is handled. Duration 225 ms by bot id=8563518142
+[2026-02-08 19:18:24,355] [INFO] [aiogram.event] - Update id=468924045 is handled. Duration 311 ms by bot id=8563518142
+[2026-02-08 22:31:02,944] [INFO] [aiogram.event] - Update id=468924046 is handled. Duration 559 ms by bot id=8563518142
+[2026-02-08 22:33:49,442] [INFO] [aiogram.event] - Update id=468924047 is handled. Duration 591 ms by bot id=8563518142
+[2026-02-08 22:33:50,651] [INFO] [aiogram.event] - Update id=468924048 is handled. Duration 325 ms by bot id=8563518142
+[2026-02-08 22:33:51,731] [INFO] [aiogram.event] - Update id=468924049 is handled. Duration 482 ms by bot id=8563518142
+[2026-02-08 22:33:54,698] [INFO] [aiogram.event] - Update id=468924050 is handled. Duration 290 ms by bot id=8563518142
+[2026-02-08 22:36:29,839] [INFO] [aiogram.event] - Update id=468924051 is handled. Duration 222 ms by bot id=8563518142
+[2026-02-08 22:36:31,553] [INFO] [aiogram.event] - Update id=468924052 is handled. Duration 308 ms by bot id=8563518142
+[2026-02-08 22:36:33,101] [INFO] [aiogram.event] - Update id=468924053 is handled. Duration 362 ms by bot id=8563518142
+[2026-02-08 22:36:37,702] [INFO] [aiogram.event] - Update id=468924054 is handled. Duration 379 ms by bot id=8563518142
+[2026-02-08 22:38:12,464] [INFO] [aiogram.dispatcher] - Polling stopped
+[2026-02-08 22:38:12,464] [INFO] [__main__] - 🛑 Бот останавливается...
+[2026-02-08 22:38:12,465] [INFO] [__main__] - ✅ Бот остановлен
+[2026-02-08 22:38:12,467] [ERROR] [aiogram.dispatcher] - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+[2026-02-08 22:38:12,470] [WARNING] [aiogram.dispatcher] - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8563518142)
+[2026-02-08 22:38:12,725] [INFO] [bot.services.scheduler] - Планировщик ежедневных задач остановлен
+[2026-02-08 22:38:12,725] [INFO] [bot.services.scheduler] - Планировщик обновлений остановлен
+[2026-02-08 22:38:12,745] [INFO] [aiogram.dispatcher] - Polling stopped for bot @biotfd_bot id=8563518142 - '1322t3tedw'
+[2026-02-08 22:38:12,748] [INFO] [__main__] - Получен сигнал остановки
+[2026-02-08 22:38:46,000] [INFO] [__main__] - 🚀 Бот запускается...
+[2026-02-08 22:38:46,005] [INFO] [bot.services.scheduler] - 🕐 Планировщик ежедневных задач запущен
+[2026-02-08 22:38:46,006] [INFO] [bot.services.scheduler] - Следующий запуск задач через 4ч 21м
+[2026-02-08 22:38:46,006] [INFO] [bot.services.scheduler] - 🕐 Планировщик обновлений запущен
+[2026-02-08 22:38:46,007] [INFO] [bot.services.scheduler] - Следующая проверка обновлений через 13ч 21м
+[2026-02-08 22:38:46,106] [INFO] [__main__] - ✅ Бот запущен: @biotfd_bot
+[2026-02-08 22:38:46,107] [INFO] [aiogram.dispatcher] - Start polling
+[2026-02-08 22:38:46,197] [INFO] [aiogram.dispatcher] - Run polling for bot @biotfd_bot id=8563518142 - '1322t3tedw'
+[2026-02-08 22:43:27,928] [INFO] [aiogram.event] - Update id=468924055 is handled. Duration 409 ms by bot id=8563518142
+[2026-02-08 22:43:30,222] [INFO] [aiogram.event] - Update id=468924056 is handled. Duration 280 ms by bot id=8563518142
+[2026-02-08 22:43:31,122] [INFO] [aiogram.event] - Update id=468924057 is handled. Duration 241 ms by bot id=8563518142
+[2026-02-08 22:45:06,842] [INFO] [aiogram.dispatcher] - Polling stopped
+[2026-02-08 22:45:06,842] [INFO] [__main__] - 🛑 Бот останавливается...
+[2026-02-08 22:45:06,843] [INFO] [__main__] - ✅ Бот остановлен
+[2026-02-08 22:45:06,844] [ERROR] [aiogram.dispatcher] - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+[2026-02-08 22:45:06,845] [WARNING] [aiogram.dispatcher] - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8563518142)
+[2026-02-08 22:45:07,102] [INFO] [bot.services.scheduler] - Планировщик ежедневных задач остановлен
+[2026-02-08 22:45:07,103] [INFO] [bot.services.scheduler] - Планировщик обновлений остановлен
+[2026-02-08 22:45:07,103] [INFO] [aiogram.dispatcher] - Polling stopped for bot @biotfd_bot id=8563518142 - '1322t3tedw'
+[2026-02-08 22:45:07,105] [INFO] [__main__] - Получен сигнал остановки
+[2026-02-08 22:45:14,866] [INFO] [__main__] - 🚀 Бот запускается...
+[2026-02-08 22:45:14,872] [INFO] [bot.services.scheduler] - 🕐 Планировщик ежедневных задач запущен
+[2026-02-08 22:45:14,880] [INFO] [bot.services.scheduler] - Следующий запуск задач через 4ч 14м
+[2026-02-08 22:45:14,895] [INFO] [bot.services.scheduler] - 🕐 Планировщик обновлений запущен
+[2026-02-08 22:45:14,896] [INFO] [bot.services.scheduler] - Следующая проверка обновлений через 13ч 14м
+[2026-02-08 22:45:15,052] [INFO] [__main__] - ✅ Бот запущен: @biotfd_bot
+[2026-02-08 22:45:15,052] [INFO] [aiogram.dispatcher] - Start polling
+[2026-02-08 22:45:15,154] [INFO] [aiogram.dispatcher] - Run polling for bot @biotfd_bot id=8563518142 - '1322t3tedw'
+[2026-02-08 22:45:26,758] [INFO] [aiogram.event] - Update id=468924058 is handled. Duration 438 ms by bot id=8563518142
+[2026-02-08 22:45:35,703] [INFO] [aiogram.event] - Update id=468924059 is handled. Duration 288 ms by bot id=8563518142
+[2026-02-08 22:45:37,137] [INFO] [aiogram.event] - Update id=468924060 is handled. Duration 244 ms by bot id=8563518142
+[2026-02-08 22:46:22,043] [INFO] [aiogram.dispatcher] - Polling stopped
+[2026-02-08 22:46:22,043] [INFO] [__main__] - 🛑 Бот останавливается...
+[2026-02-08 22:46:22,044] [INFO] [__main__] - ✅ Бот остановлен
+[2026-02-08 22:46:22,045] [ERROR] [aiogram.dispatcher] - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+[2026-02-08 22:46:22,045] [WARNING] [aiogram.dispatcher] - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8563518142)
+[2026-02-08 22:46:22,300] [INFO] [bot.services.scheduler] - Планировщик ежедневных задач остановлен
+[2026-02-08 22:46:22,301] [INFO] [bot.services.scheduler] - Планировщик обновлений остановлен
+[2026-02-08 22:46:22,302] [INFO] [aiogram.dispatcher] - Polling stopped for bot @biotfd_bot id=8563518142 - '1322t3tedw'
+[2026-02-08 22:46:22,312] [INFO] [__main__] - Получен сигнал остановки
+[2026-02-08 22:46:30,169] [INFO] [__main__] - 🚀 Бот запускается...
+[2026-02-08 22:46:30,172] [INFO] [bot.services.scheduler] - 🕐 Планировщик ежедневных задач запущен
+[2026-02-08 22:46:30,172] [INFO] [bot.services.scheduler] - Следующий запуск задач через 4ч 13м
+[2026-02-08 22:46:30,172] [INFO] [bot.services.scheduler] - 🕐 Планировщик обновлений запущен
+[2026-02-08 22:46:30,173] [INFO] [bot.services.scheduler] - Следующая проверка обновлений через 13ч 13м
+[2026-02-08 22:46:30,282] [INFO] [__main__] - ✅ Бот запущен: @biotfd_bot
+[2026-02-08 22:46:30,288] [INFO] [aiogram.dispatcher] - Start polling
+[2026-02-08 22:46:30,384] [INFO] [aiogram.dispatcher] - Run polling for bot @biotfd_bot id=8563518142 - '1322t3tedw'
+[2026-02-08 22:46:34,643] [INFO] [aiogram.event] - Update id=468924061 is handled. Duration 476 ms by bot id=8563518142
+[2026-02-08 22:47:01,912] [INFO] [aiogram.dispatcher] - Polling stopped
+[2026-02-08 22:47:01,913] [INFO] [__main__] - 🛑 Бот останавливается...
+[2026-02-08 22:47:01,914] [INFO] [__main__] - ✅ Бот остановлен
+[2026-02-08 22:47:01,917] [ERROR] [aiogram.dispatcher] - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+[2026-02-08 22:47:01,918] [WARNING] [aiogram.dispatcher] - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8563518142)
+[2026-02-08 22:47:02,180] [INFO] [bot.services.scheduler] - Планировщик ежедневных задач остановлен
+[2026-02-08 22:47:02,181] [INFO] [bot.services.scheduler] - Планировщик обновлений остановлен
+[2026-02-08 22:47:02,181] [INFO] [aiogram.dispatcher] - Polling stopped for bot @biotfd_bot id=8563518142 - '1322t3tedw'
+[2026-02-08 22:47:02,183] [INFO] [__main__] - Получен сигнал остановки
+[2026-02-08 22:47:11,678] [INFO] [__main__] - 🚀 Бот запускается...
+[2026-02-08 22:47:11,681] [INFO] [bot.services.scheduler] - 🕐 Планировщик ежедневных задач запущен
+[2026-02-08 22:47:11,682] [INFO] [bot.services.scheduler] - Следующий запуск задач через 4ч 12м
+[2026-02-08 22:47:11,682] [INFO] [bot.services.scheduler] - 🕐 Планировщик обновлений запущен
+[2026-02-08 22:47:11,683] [INFO] [bot.services.scheduler] - Следующая проверка обновлений через 13ч 12м
+[2026-02-08 22:47:11,811] [INFO] [__main__] - ✅ Бот запущен: @biotfd_bot
+[2026-02-08 22:47:11,816] [INFO] [aiogram.dispatcher] - Start polling
+[2026-02-08 22:47:11,911] [INFO] [aiogram.dispatcher] - Run polling for bot @biotfd_bot id=8563518142 - '1322t3tedw'
+[2026-02-08 22:50:09,297] [INFO] [aiogram.event] - Update id=468924062 is handled. Duration 535 ms by bot id=8563518142
+[2026-02-08 22:50:10,622] [INFO] [aiogram.event] - Update id=468924063 is handled. Duration 260 ms by bot id=8563518142
+[2026-02-08 22:50:12,604] [INFO] [aiogram.event] - Update id=468924064 is handled. Duration 291 ms by bot id=8563518142
+[2026-02-08 22:50:14,112] [INFO] [aiogram.event] - Update id=468924065 is handled. Duration 271 ms by bot id=8563518142
+[2026-02-08 22:50:15,876] [INFO] [aiogram.event] - Update id=468924066 is handled. Duration 315 ms by bot id=8563518142
+[2026-02-08 22:50:21,549] [INFO] [database.requests] - Настройка обновлена: broadcast_message
+[2026-02-08 22:50:21,888] [INFO] [aiogram.event] - Update id=468924067 is handled. Duration 429 ms by bot id=8563518142
+[2026-02-08 22:50:23,960] [INFO] [aiogram.event] - Update id=468924068 is handled. Duration 271 ms by bot id=8563518142
+[2026-02-08 22:50:24,808] [INFO] [database.requests] - Настройка обновлена: broadcast_in_progress
+[2026-02-08 22:50:26,555] [INFO] [database.requests] - Настройка обновлена: broadcast_in_progress
+[2026-02-08 22:50:26,888] [INFO] [aiogram.event] - Update id=468924069 is handled. Duration 2095 ms by bot id=8563518142
+[2026-02-08 22:50:46,803] [INFO] [aiogram.event] - Update id=468924070 is handled. Duration 242 ms by bot id=8563518142
+[2026-02-08 22:50:51,146] [INFO] [aiogram.event] - Update id=468924071 is handled. Duration 211 ms by bot id=8563518142
+[2026-02-08 22:50:52,170] [INFO] [aiogram.event] - Update id=468924072 is handled. Duration 288 ms by bot id=8563518142
+[2026-02-08 22:50:53,255] [INFO] [aiogram.event] - Update id=468924073 is handled. Duration 223 ms by bot id=8563518142
+[2026-02-08 22:50:54,842] [INFO] [aiogram.event] - Update id=468924074 is handled. Duration 278 ms by bot id=8563518142
+[2026-02-08 22:50:57,956] [INFO] [aiogram.event] - Update id=468924075 is handled. Duration 218 ms by bot id=8563518142
+[2026-02-08 22:50:59,081] [INFO] [aiogram.event] - Update id=468924076 is handled. Duration 412 ms by bot id=8563518142
+[2026-02-08 22:50:59,990] [INFO] [aiogram.event] - Update id=468924077 is handled. Duration 212 ms by bot id=8563518142
+[2026-02-08 22:51:01,252] [INFO] [aiogram.event] - Update id=468924078 is handled. Duration 245 ms by bot id=8563518142
+[2026-02-08 22:51:03,313] [INFO] [database.requests] - Настройка обновлена: broadcast_filter
+[2026-02-08 22:51:03,509] [INFO] [aiogram.event] - Update id=468924079 is not handled. Duration 206 ms by bot id=8563518142
+[2026-02-08 22:51:03,510] [ERROR] [aiogram.event] - Cause exception while process update id=468924079 by bot id=8563518142
+TelegramBadRequest: Telegram server says - Bad Request: message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message
+Traceback (most recent call last):
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 320, in _process_update
+    response = await self.feed_update(bot, update, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 164, in feed_update
+    response = await self.update.wrap_outer_middleware(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\error.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\user_context.py", line 58, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\fsm\middleware.py", line 43, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 71, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 283, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 161, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 153, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 189, in _propagate_event
+    response = await router.propagate_event(update_type=update_type, event=event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 161, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 153, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 189, in _propagate_event
+    response = await router.propagate_event(update_type=update_type, event=event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 161, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 153, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 181, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 71, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\Суетной-ПК\Desktop\555\bot\handlers\admin\broadcast.py", line 268, in broadcast_set_filter
+    await callback.message.edit_text(
+    ...<3 lines>...
+    )
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\methods\base.py", line 82, in emit
+    return await bot(self)
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\client\bot.py", line 484, in __call__
+    return await self.session(self, method, timeout=request_timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\client\session\base.py", line 259, in __call__
+    return cast(TelegramType, await middleware(bot, method))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Суетной-ПК\Desktop\555\bot\middlewares\parse_mode_fallback.py", line 34, in make_request
+    return await super().make_request(bot, method, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\client\session\aiohttp.py", line 177, in make_request
+    response = self.check_response(
+        bot=bot,
+    ...<2 lines>...
+        content=raw_result,
+    )
+  File "C:\Users\Суетной-ПК\Desktop\555\.venv\Lib\site-packages\aiogram\client\session\base.py", line 121, in check_response
+    raise TelegramBadRequest(method=method, message=description)
+aiogram.exceptions.TelegramBadRequest: Telegram server says - Bad Request: message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message
+[2026-02-08 22:51:07,526] [INFO] [aiogram.event] - Update id=468924080 is handled. Duration 329 ms by bot id=8563518142
+[2026-02-08 22:51:08,946] [INFO] [database.requests] - Настройка обновлена: broadcast_in_progress
+[2026-02-08 22:51:10,768] [INFO] [database.requests] - Настройка обновлена: broadcast_in_progress
+[2026-02-08 22:51:11,024] [INFO] [aiogram.event] - Update id=468924081 is handled. Duration 2091 ms by bot id=8563518142
+[2026-02-08 22:51:15,758] [INFO] [aiogram.event] - Update id=468924082 is handled. Duration 283 ms by bot id=8563518142
+[2026-02-08 22:51:17,689] [INFO] [aiogram.event] - Update id=468924083 is handled. Duration 286 ms by bot id=8563518142
+[2026-02-08 22:51:18,660] [INFO] [aiogram.event] - Update id=468924084 is handled. Duration 226 ms by bot id=8563518142
+[2026-02-08 22:51:41,114] [INFO] [aiogram.event] - Update id=468924085 is handled. Duration 247 ms by bot id=8563518142
+[2026-02-08 22:51:47,363] [INFO] [aiogram.event] - Update id=468924086 is handled. Duration 300 ms by bot id=8563518142
+[2026-02-08 22:51:48,117] [INFO] [database.requests] - Настройка обновлена: broadcast_in_progress
+[2026-02-08 22:51:50,077] [INFO] [database.requests] - Настройка обновлена: broadcast_in_progress
+[2026-02-08 22:51:50,320] [INFO] [aiogram.event] - Update id=468924087 is handled. Duration 2215 ms by bot id=8563518142
+[2026-02-08 22:52:51,676] [INFO] [aiogram.event] - Update id=468924088 is handled. Duration 157 ms by bot id=8563518142
+[2026-02-08 22:52:56,023] [INFO] [aiogram.event] - Update id=468924089 is handled. Duration 249 ms by bot id=8563518142
+[2026-02-08 22:53:00,413] [INFO] [aiogram.event] - Update id=468924090 is handled. Duration 242 ms by bot id=8563518142
+[2026-02-08 22:53:05,749] [INFO] [aiogram.event] - Update id=468924091 is handled. Duration 308 ms by bot id=8563518142
+[2026-02-08 22:53:10,153] [INFO] [aiogram.event] - Update id=468924092 is handled. Duration 232 ms by bot id=8563518142
+[2026-02-08 22:58:04,122] [INFO] [aiogram.event] - Update id=468924093 is handled. Duration 284 ms by bot id=8563518142
+[2026-02-08 23:02:32,566] [INFO] [aiogram.dispatcher] - Polling stopped
+[2026-02-08 23:02:32,566] [INFO] [__main__] - 🛑 Бот останавливается...
+[2026-02-08 23:02:32,567] [INFO] [__main__] - ✅ Бот остановлен
+[2026-02-08 23:02:32,568] [ERROR] [aiogram.dispatcher] - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+[2026-02-08 23:02:32,569] [WARNING] [aiogram.dispatcher] - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8563518142)
+[2026-02-08 23:02:32,827] [INFO] [bot.services.scheduler] - Планировщик ежедневных задач остановлен
+[2026-02-08 23:02:32,827] [INFO] [bot.services.scheduler] - Планировщик обновлений остановлен
+[2026-02-08 23:02:32,828] [INFO] [aiogram.dispatcher] - Polling stopped for bot @biotfd_bot id=8563518142 - '1322t3tedw'
+[2026-02-08 23:02:32,830] [INFO] [__main__] - Получен сигнал остановки
+[2026-02-08 23:02:49,670] [INFO] [__main__] - 🚀 Бот запускается...
+[2026-02-08 23:02:49,680] [INFO] [bot.services.scheduler] - 🕐 Планировщик ежедневных задач запущен
+[2026-02-08 23:02:49,681] [INFO] [bot.services.scheduler] - Следующий запуск задач через 3ч 57м
+[2026-02-08 23:02:49,681] [INFO] [bot.services.scheduler] - 🕐 Планировщик обновлений запущен
+[2026-02-08 23:02:49,682] [INFO] [bot.services.scheduler] - Следующая проверка обновлений через 12ч 57м
+[2026-02-08 23:02:49,766] [INFO] [__main__] - ✅ Бот запущен: @biotfd_bot
+[2026-02-08 23:02:49,767] [INFO] [aiogram.dispatcher] - Start polling
+[2026-02-08 23:02:49,850] [INFO] [aiogram.dispatcher] - Run polling for bot @biotfd_bot id=8563518142 - '1322t3tedw'
+[2026-02-08 23:02:59,151] [INFO] [aiogram.event] - Update id=468924094 is handled. Duration 732 ms by bot id=8563518142
+[2026-02-08 23:03:01,232] [INFO] [aiogram.event] - Update id=468924095 is handled. Duration 251 ms by bot id=8563518142
+[2026-02-08 23:04:53,794] [INFO] [aiogram.dispatcher] - Polling stopped
+[2026-02-08 23:04:53,794] [INFO] [__main__] - 🛑 Бот останавливается...
+[2026-02-08 23:04:53,795] [INFO] [__main__] - ✅ Бот остановлен
+[2026-02-08 23:04:53,796] [ERROR] [aiogram.dispatcher] - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+[2026-02-08 23:04:53,796] [WARNING] [aiogram.dispatcher] - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8563518142)
+[2026-02-08 23:04:54,057] [INFO] [bot.services.scheduler] - Планировщик ежедневных задач остановлен
+[2026-02-08 23:04:54,057] [INFO] [bot.services.scheduler] - Планировщик обновлений остановлен
+[2026-02-08 23:04:54,058] [INFO] [aiogram.dispatcher] - Polling stopped for bot @biotfd_bot id=8563518142 - '1322t3tedw'
+[2026-02-08 23:04:54,059] [INFO] [__main__] - Получен сигнал остановки
+[2026-02-08 23:05:01,717] [INFO] [__main__] - 🚀 Бот запускается...
+[2026-02-08 23:05:01,721] [INFO] [bot.services.scheduler] - 🕐 Планировщик ежедневных задач запущен
+[2026-02-08 23:05:01,723] [INFO] [bot.services.scheduler] - Следующий запуск задач через 3ч 54м
+[2026-02-08 23:05:01,724] [INFO] [bot.services.scheduler] - 🕐 Планировщик обновлений запущен
+[2026-02-08 23:05:01,725] [INFO] [bot.services.scheduler] - Следующая проверка обновлений через 12ч 54м
+[2026-02-08 23:05:01,819] [INFO] [__main__] - ✅ Бот запущен: @biotfd_bot
+[2026-02-08 23:05:01,833] [INFO] [aiogram.dispatcher] - Start polling
+[2026-02-08 23:05:01,947] [INFO] [aiogram.dispatcher] - Run polling for bot @biotfd_bot id=8563518142 - '1322t3tedw'
+[2026-02-08 23:05:13,069] [INFO] [aiogram.event] - Update id=468924096 is handled. Duration 449 ms by bot id=8563518142
+[2026-02-08 23:05:14,518] [INFO] [aiogram.event] - Update id=468924097 is handled. Duration 247 ms by bot id=8563518142
+[2026-02-08 23:06:43,383] [INFO] [aiogram.dispatcher] - Polling stopped
+[2026-02-08 23:06:43,384] [INFO] [__main__] - 🛑 Бот останавливается...
+[2026-02-08 23:06:43,384] [INFO] [__main__] - ✅ Бот остановлен
+[2026-02-08 23:06:43,386] [ERROR] [aiogram.dispatcher] - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+[2026-02-08 23:06:43,386] [WARNING] [aiogram.dispatcher] - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8563518142)
+[2026-02-08 23:06:43,638] [INFO] [bot.services.scheduler] - Планировщик ежедневных задач остановлен
+[2026-02-08 23:06:43,638] [INFO] [bot.services.scheduler] - Планировщик обновлений остановлен
+[2026-02-08 23:06:43,639] [INFO] [aiogram.dispatcher] - Polling stopped for bot @biotfd_bot id=8563518142 - '1322t3tedw'
+[2026-02-08 23:06:43,640] [INFO] [__main__] - Получен сигнал остановки
+[2026-02-08 23:07:00,735] [INFO] [__main__] - 🚀 Бот запускается...
+[2026-02-08 23:07:00,738] [INFO] [bot.services.scheduler] - 🕐 Планировщик ежедневных задач запущен
+[2026-02-08 23:07:00,739] [INFO] [bot.services.scheduler] - Следующий запуск задач через 3ч 52м
+[2026-02-08 23:07:00,739] [INFO] [bot.services.scheduler] - 🕐 Планировщик обновлений запущен
+[2026-02-08 23:07:00,740] [INFO] [bot.services.scheduler] - Следующая проверка обновлений через 12ч 52м
+[2026-02-08 23:07:00,833] [INFO] [__main__] - ✅ Бот запущен: @biotfd_bot
+[2026-02-08 23:07:00,834] [INFO] [aiogram.dispatcher] - Start polling
+[2026-02-08 23:07:00,930] [INFO] [aiogram.dispatcher] - Run polling for bot @biotfd_bot id=8563518142 - '1322t3tedw'
+[2026-02-08 23:07:04,949] [INFO] [aiogram.event] - Update id=468924099 is handled. Duration 417 ms by bot id=8563518142
+[2026-02-08 23:07:07,636] [INFO] [aiogram.event] - Update id=468924100 is handled. Duration 252 ms by bot id=8563518142
+[2026-02-08 23:07:09,427] [INFO] [aiogram.event] - Update id=468924101 is handled. Duration 255 ms by bot id=8563518142
+[2026-02-08 23:07:10,215] [INFO] [aiogram.event] - Update id=468924102 is handled. Duration 248 ms by bot id=8563518142
+[2026-02-08 23:07:12,952] [INFO] [aiogram.event] - Update id=468924103 is handled. Duration 263 ms by bot id=8563518142
+[2026-02-08 23:07:14,005] [INFO] [aiogram.event] - Update id=468924104 is handled. Duration 260 ms by bot id=8563518142
+[2026-02-08 23:07:21,786] [INFO] [aiogram.event] - Update id=468924105 is handled. Duration 264 ms by bot id=8563518142
+[2026-02-08 23:07:23,552] [INFO] [aiogram.event] - Update id=468924106 is handled. Duration 270 ms by bot id=8563518142
+[2026-02-08 23:07:27,015] [INFO] [aiogram.event] - Update id=468924107 is handled. Duration 304 ms by bot id=8563518142
+[2026-02-08 23:07:28,910] [INFO] [database.requests] - Настройка обновлена: news_channel_link
+[2026-02-08 23:07:29,099] [WARNING] [bot.middlewares.parse_mode_fallback] - Ошибка Markdown парсинга в SendMessage, повторяю без форматирования: Telegram server says - Bad Request: can't parse entities: Can't find end of the entity starting at byte offset 66
+[2026-02-08 23:07:29,240] [INFO] [aiogram.event] - Update id=468924108 is handled. Duration 341 ms by bot id=8563518142
+[2026-02-08 23:07:31,824] [INFO] [aiogram.event] - Update id=468924109 is handled. Duration 264 ms by bot id=8563518142
+[2026-02-08 23:07:33,102] [INFO] [aiogram.event] - Update id=468924110 is handled. Duration 376 ms by bot id=8563518142
+[2026-02-08 23:07:38,386] [INFO] [aiogram.dispatcher] - Polling stopped
+[2026-02-08 23:07:38,387] [INFO] [__main__] - 🛑 Бот останавливается...
+[2026-02-08 23:07:38,387] [INFO] [__main__] - ✅ Бот остановлен
+[2026-02-08 23:07:38,389] [ERROR] [aiogram.dispatcher] - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+[2026-02-08 23:07:38,389] [WARNING] [aiogram.dispatcher] - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8563518142)
+[2026-02-08 23:07:38,640] [INFO] [bot.services.scheduler] - Планировщик ежедневных задач остановлен
+[2026-02-08 23:07:38,641] [INFO] [bot.services.scheduler] - Планировщик обновлений остановлен
+[2026-02-08 23:07:38,641] [INFO] [aiogram.dispatcher] - Polling stopped for bot @biotfd_bot id=8563518142 - '1322t3tedw'
+[2026-02-08 23:07:38,642] [INFO] [__main__] - Получен сигнал остановки
+[2026-02-08 23:07:55,218] [INFO] [__main__] - 🚀 Бот запускается...
+[2026-02-08 23:07:55,223] [INFO] [bot.services.scheduler] - 🕐 Планировщик ежедневных задач запущен
+[2026-02-08 23:07:55,226] [INFO] [bot.services.scheduler] - Следующий запуск задач через 3ч 52м
+[2026-02-08 23:07:55,233] [INFO] [bot.services.scheduler] - 🕐 Планировщик обновлений запущен
+[2026-02-08 23:07:55,234] [INFO] [bot.services.scheduler] - Следующая проверка обновлений через 12ч 52м
+[2026-02-08 23:07:55,315] [INFO] [__main__] - ✅ Бот запущен: @biotfd_bot
+[2026-02-08 23:07:55,316] [INFO] [aiogram.dispatcher] - Start polling
+[2026-02-08 23:07:55,407] [INFO] [aiogram.dispatcher] - Run polling for bot @biotfd_bot id=8563518142 - '1322t3tedw'
+[2026-02-08 23:07:59,043] [INFO] [aiogram.event] - Update id=468924111 is handled. Duration 526 ms by bot id=8563518142
+[2026-02-08 23:08:00,167] [INFO] [aiogram.event] - Update id=468924112 is handled. Duration 315 ms by bot id=8563518142
+[2026-02-08 23:08:03,041] [INFO] [aiogram.event] - Update id=468924113 is handled. Duration 235 ms by bot id=8563518142
+[2026-02-08 23:08:04,229] [INFO] [aiogram.event] - Update id=468924114 is handled. Duration 245 ms by bot id=8563518142
+[2026-02-08 23:08:08,275] [INFO] [aiogram.event] - Update id=468924115 is handled. Duration 298 ms by bot id=8563518142
+[2026-02-08 23:08:15,308] [INFO] [aiogram.event] - Update id=468924116 is handled. Duration 250 ms by bot id=8563518142
+[2026-02-08 23:08:17,458] [INFO] [aiogram.event] - Update id=468924117 is handled. Duration 239 ms by bot id=8563518142
+[2026-02-08 23:08:20,519] [INFO] [aiogram.event] - Update id=468924118 is handled. Duration 315 ms by bot id=8563518142
+[2026-02-08 23:08:33,066] [INFO] [aiogram.event] - Update id=468924119 is handled. Duration 288 ms by bot id=8563518142
+[2026-02-08 23:08:34,529] [INFO] [aiogram.event] - Update id=468924120 is handled. Duration 238 ms by bot id=8563518142
+[2026-02-08 23:08:35,785] [INFO] [aiogram.event] - Update id=468924121 is handled. Duration 237 ms by bot id=8563518142
+[2026-02-08 23:08:36,862] [INFO] [aiogram.event] - Update id=468924122 is handled. Duration 317 ms by bot id=8563518142
+[2026-02-08 23:08:38,896] [INFO] [aiogram.event] - Update id=468924123 is handled. Duration 247 ms by bot id=8563518142
+[2026-02-08 23:09:35,445] [INFO] [database.requests] - Настройка обновлена: help_page_text
+[2026-02-08 23:09:35,678] [INFO] [aiogram.event] - Update id=468924124 is handled. Duration 256 ms by bot id=8563518142
+[2026-02-08 23:09:38,325] [INFO] [aiogram.event] - Update id=468924125 is handled. Duration 228 ms by bot id=8563518142
+[2026-02-08 23:09:39,353] [INFO] [aiogram.event] - Update id=468924126 is handled. Duration 228 ms by bot id=8563518142
+[2026-02-08 23:09:40,576] [INFO] [aiogram.event] - Update id=468924127 is handled. Duration 212 ms by bot id=8563518142
+[2026-02-08 23:09:41,988] [INFO] [aiogram.event] - Update id=468924128 is handled. Duration 256 ms by bot id=8563518142
+[2026-02-08 23:09:43,247] [INFO] [aiogram.event] - Update id=468924129 is handled. Duration 282 ms by bot id=8563518142
+[2026-02-08 23:09:48,557] [INFO] [aiogram.event] - Update id=468924130 is handled. Duration 255 ms by bot id=8563518142
+[2026-02-08 23:09:49,734] [INFO] [aiogram.event] - Update id=468924131 is handled. Duration 416 ms by bot id=8563518142
+[2026-02-08 23:09:52,833] [INFO] [aiogram.event] - Update id=468924132 is handled. Duration 309 ms by bot id=8563518142
+[2026-02-08 23:09:53,946] [INFO] [aiogram.event] - Update id=468924133 is handled. Duration 248 ms by bot id=8563518142
+[2026-02-08 23:09:55,169] [INFO] [aiogram.event] - Update id=468924134 is handled. Duration 404 ms by bot id=8563518142
+[2026-02-08 23:11:11,089] [INFO] [database.requests] - Настройка обновлена: help_page_text
+[2026-02-08 23:11:11,283] [INFO] [aiogram.event] - Update id=468924135 is handled. Duration 201 ms by bot id=8563518142
+[2026-02-08 23:11:12,839] [INFO] [aiogram.event] - Update id=468924136 is handled. Duration 247 ms by bot id=8563518142
+[2026-02-08 23:11:13,727] [INFO] [aiogram.event] - Update id=468924137 is handled. Duration 239 ms by bot id=8563518142
+[2026-02-09 00:31:57,611] [ERROR] [aiogram.dispatcher] - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+[2026-02-09 00:31:57,612] [WARNING] [aiogram.dispatcher] - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8563518142)
+[2026-02-09 00:32:16,124] [INFO] [aiogram.dispatcher] - Connection established (tryings = 1, bot id = 8563518142)
+[2026-02-09 01:47:13,712] [INFO] [aiogram.dispatcher] - Polling stopped
+[2026-02-09 01:47:13,713] [INFO] [__main__] - 🛑 Бот останавливается...
+[2026-02-09 01:47:13,713] [INFO] [__main__] - ✅ Бот остановлен
+[2026-02-09 01:47:13,714] [ERROR] [aiogram.dispatcher] - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+[2026-02-09 01:47:13,715] [WARNING] [aiogram.dispatcher] - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8563518142)
+[2026-02-09 01:47:13,976] [INFO] [bot.services.scheduler] - Планировщик ежедневных задач остановлен
+[2026-02-09 01:47:13,976] [INFO] [bot.services.scheduler] - Планировщик обновлений остановлен
+[2026-02-09 01:47:13,995] [INFO] [aiogram.dispatcher] - Polling stopped for bot @biotfd_bot id=8563518142 - '1322t3tedw'
+[2026-02-09 01:47:14,018] [INFO] [__main__] - Получен сигнал остановки
